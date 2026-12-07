@@ -2,288 +2,915 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Upendra Vamsi Nallajarla — Infrastructure Lead</title>
-<meta name="description" content="Upendra Vamsi Nallajarla — Infrastructure Lead with 6+ years managing Linux & Windows server fleets across AWS, Azure and GCP. Automation, uptime, observability, cost optimization.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vamsi — The Series</title>
+<meta name="description" content="Upendra Vamsi Nallajarla — Infrastructure Lead with 7 years running Linux and Windows server fleets across AWS, Azure and GCP. 500+ servers, 99.95% uptime, 30% cost reduction.">
+<meta property="og:title" content="Vamsi — The Series">
+<meta property="og:description" content="Infrastructure Lead · 500+ servers · 99.95% uptime · AWS, Azure, GCP">
+<meta property="og:image" content="nuv.png">
+<meta name="theme-color" content="#0d0d12">
 <link rel="icon" type="image/png" href="nuv.png">
 <link rel="apple-touch-icon" href="nuv.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a premium streaming night in — cinematic, confident, playful at the edges
+   IDEA: a streaming service whose only show is Vamsi's career; pick a profile, binge the seasons
+   PICTURE: key art of glowing server racks behind the NUV mark, lit in signal red
+   COLOUR+TYPE: near-black #0d0d12, signal red, award gold, uptime green; Bebas Neue titles, Inter body, Instrument Serif quotes
+   LAYOUT: billboard hero + card rows; the chosen profile reorders what plays first */
+@font-face{font-family:'Bebas Neue';src:url(fonts/bebas-neue-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Instrument Serif';src:url(fonts/instrument-serif-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Instrument Serif';src:url(fonts/instrument-serif-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+:root{color-scheme:dark;--bg:#0d0d12;--bg2:#16161e;--line:#272732;--ink:#f4f4f6;--mute:#a6a6b3;--dim:#71717f;--red:#e5182b;--gold:#d9b45a;--ok:#3fd17a;--disp:'Bebas Neue',Impact,'Arial Narrow',sans-serif;--serif:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(4vw,16px) 0}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 10px;color:var(--red);font:700 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--red);box-shadow:0 -5px 0 var(--red)}
+.title{margin:0;font:400 clamp(46px,6.4vw,88px)/.9 var(--disp);letter-spacing:.01em;text-wrap:balance;text-shadow:0 3px 0 #0008}
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px}
+.note{max-width:34ch;margin:0;color:var(--dim);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 22px;border:0;border-radius:6px;font:600 15px/1 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.12)}.btn:active{transform:scale(.97)}
+.btn.w{background:#fff;color:#0b0b0f}.btn.g{background:#6d6d7c73;color:#fff}.btn.r{background:var(--red);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #4a4a57}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:14px 4px 22px;margin:0 -4px}
+.track::-webkit-scrollbar{display:none}
+.arrows{display:flex;gap:8px}.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid #3a3a46;background:#16161ecc;cursor:pointer;font-size:20px;line-height:1}
+.arrows button:hover{background:#fff;color:#000}
+.g1{background:radial-gradient(130% 120% at 100% 0%,#2f6bff,#0e1c4a 45%,#0b0b14)}.g2{background:radial-gradient(130% 120% at 100% 0%,#ff9f1c,#4d2506 45%,#120b06)}
+.g3{background:radial-gradient(130% 120% at 100% 0%,#ff2a3d,#5c0a15 45%,#12070a)}.g4{background:radial-gradient(130% 120% at 100% 0%,#19c37d,#08422c 45%,#07110d)}
+.g5{background:radial-gradient(130% 120% at 100% 0%,#8f5cff,#2a1260 45%,#0e0818)}.g6{background:radial-gradient(130% 120% at 100% 0%,#13b5c9,#073e48 45%,#061014)}
+.g7{background:radial-gradient(130% 120% at 100% 0%,#ff4fa3,#5a0f3a 45%,#12060d)}.g8{background:radial-gradient(130% 120% at 100% 0%,#e8c36a,#4a3a12 45%,#110e07)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  
-<!-- interactive background -->
-<div class="grid-bg" aria-hidden="true"></div>
-<canvas id="bgNet" aria-hidden="true"></canvas>
+
+<!-- ═══ INTRO: title card ═══ -->
+<style>
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000;overflow:hidden;cursor:pointer}
+#intro[hidden]{display:none}
+#intro.run{animation:gone 0s 3.4s forwards}
+#intro .in{text-align:center}
+#intro.run .in{animation:zoom 3.3s cubic-bezier(.7,0,.25,1) forwards}
+#intro img{width:76px;margin:0 auto 14px;opacity:0;filter:drop-shadow(0 0 18px #e5182bcc)}
+#intro.run img{animation:fade .6s .1s forwards}
+#intro h1{margin:0;font:400 clamp(110px,24vw,300px)/.82 var(--disp);color:#fff;text-shadow:0 0 40px #e5182b99,0 0 140px #e5182b66}
+#intro .ch{display:inline-block;opacity:0;transform:translateY(40px) scale(1.25)}
+#intro.run .ch{animation:chIn .8s cubic-bezier(.2,.8,.2,1) var(--d) forwards}
+#intro p{margin:16px 0 0;color:var(--red);font:700 13px/1 Inter,sans-serif;letter-spacing:.6em;opacity:0}
+#intro.run p{animation:fade .7s 1.3s forwards}
+#intro .skip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 16px;border:1px solid #444;border-radius:6px;background:#0008;color:#bbb;font-size:13px;cursor:pointer}
+@keyframes zoom{0%{transform:scale(.94)}72%{transform:scale(1.06);opacity:1}100%{transform:scale(2.8);opacity:0}}
+@keyframes chIn{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+@keyframes gone{to{visibility:hidden;pointer-events:none}}
+</style>
+<div id="intro" class="run" role="dialog" aria-label="Intro">
+  <div class="in">
+    <img src="nuv.png" alt="">
+    <h1 aria-label="Vamsi"><span class="ch" style="--d:.35s">V</span><span class="ch" style="--d:.45s">A</span><span class="ch" style="--d:.55s">M</span><span class="ch" style="--d:.65s">S</span><span class="ch" style="--d:.75s">I</span></h1>
+    <p>THE INFRASTRUCTURE SERIES</p>
+  </div>
+  <button class="skip" type="button">Skip intro</button>
+</div>
+
+<!-- ═══ WHO'S WATCHING ═══ -->
+<style>
+#who{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:24px;overflow:auto;background:radial-gradient(70% 55% at 50% 0%,#3a0d16,transparent 70%),var(--bg);animation:fade .5s both}
+#who[hidden]{display:none}
+#who .wrap{text-align:center;max-width:900px}
+#who h2{margin:0;font:500 clamp(32px,5vw,56px)/1.1 Inter,sans-serif;letter-spacing:-.01em}
+.profiles{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(16px,2.6vw,34px);margin:36px 0 30px}
+.pf{width:clamp(118px,14vw,160px);padding:0;border:0;background:none;cursor:pointer;text-align:center}
+.av{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:10px;overflow:hidden;font:400 64px/1 var(--disp);color:#fff;transition:transform .25s,box-shadow .25s}
+.av img{width:70%;filter:drop-shadow(0 0 12px #0008)}.av svg{width:46%}
+.av.p-vamsi{background:radial-gradient(90% 90% at 30% 20%,#ff4152,#a10b19 55%,#4a050c)}
+.av.p-recruiter{background:linear-gradient(150deg,#4fd1e8,#1f7fb0 60%,#15476e)}
+.av.p-engineer{background:linear-gradient(150deg,#58e07f,#1f9d55 60%,#0f5a31)}
+.av.p-manager{background:linear-gradient(150deg,#ffc94d,#e08a12 60%,#8a4a05)}
+.av .tag{position:absolute;top:8px;right:8px;padding:3px 6px;border-radius:3px;background:var(--red);font:700 10px/1 Inter;letter-spacing:.12em}
+.pf:focus-visible{outline:none}.pf:hover .av,.pf:focus-visible .av{transform:scale(1.06);box-shadow:0 0 0 3px #fff}
+.pf b{display:block;margin-top:12px;color:#ccc;font-weight:500;font-size:17px}.pf:hover b{color:#fff}
+.pf small{display:block;margin-top:4px;color:var(--dim);font-size:13px;line-height:1.35}
+#who .fine{max-width:46ch;margin:0 auto;color:var(--dim);font-size:14px}
+</style>
+<div id="who" role="dialog" aria-modal="true" aria-labelledby="whoT" hidden>
+  <div class="wrap">
+    <h2 id="whoT">Who's watching?</h2>
+    <div class="profiles">
+      <button class="pf" type="button" data-p="vamsi"><span class="av p-vamsi"><img src="nuv.png" alt=""><span class="tag">MAIN</span></span><b>Vamsi</b><small>The full series, in order</small></button>
+      <button class="pf" type="button" data-p="recruiter"><span class="av p-recruiter">R</span><b>Recruiter</b><small>Resume, experience &amp; credentials first</small></button>
+      <button class="pf" type="button" data-p="engineer"><span class="av p-engineer"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 14 6 24l10 10M32 14l10 10-10 10M27 9l-6 30"/></svg></span><b>Engineer</b><small>Projects, skills &amp; stack first</small></button>
+      <button class="pf" type="button" data-p="manager"><span class="av p-manager"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40h32M13 32v-8M22 32V18M31 32V12M10 18l10-8 7 5 11-9"/></svg></span><b>Hiring Manager</b><small>Impact, metrics &amp; leadership first</small></button>
+    </div>
+    <p class="fine">Every profile watches the same true story of Upendra Vamsi Nallajarla — it only changes what plays first.</p>
+  </div>
+</div>
 
 <!-- ═══ NAV ═══ -->
-<nav class="nav">
-  <a href="#top" class="nav-logo mono">
-    <img src="nuv.png" alt="NUV logo" class="nav-icon">
-    <span class="accent">Upendra Vamsi Nallajarla</span>
-  </a>
-  <div class="nav-links">
-    <a href="#about">about</a>
-    <a href="#skills">skills</a>
-    <a href="#experience">experience</a>
-    <a href="#projects">projects</a>
-    <a href="#certs">certs</a>
-    <a href="#contact" class="nav-cta">contact</a>
+<style>
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:30px;height:68px;padding:0 max(4vw,16px);background:linear-gradient(#000d,#0000);transition:background .3s}
+.nav.solid{background:#0d0d12f0;backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none;color:var(--red);font:400 30px/1 var(--disp);letter-spacing:.05em}
+.brand img{width:32px}
+.links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:#d4d4da;font-size:14px;text-decoration:none;padding:10px 0}
+.links a:hover{color:#fff}.links a.on{color:#fff;font-weight:700}
+.me{display:flex;align-items:center;gap:10px;margin-left:auto;flex:none;padding:0;border:0;background:none;cursor:pointer}
+.me .av{width:36px;border-radius:5px;font-size:20px}.me .av .tag{display:none}
+.me span:last-child{color:#ccc;font-size:12px}
+@media(max-width:820px){.nav{flex-wrap:wrap;height:auto;gap:0 16px;padding-top:10px}.links{order:3;width:100%;gap:18px}.me span:last-child{display:none}}
+</style>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="#home"><img src="nuv.png" alt="NUV logo">VAMSI</a>
+  <div class="links">
+    <a href="#home" class="on">Home</a><a href="#story">The Full Story</a><a href="#moments">Top Moments</a><a href="#genres">Skills</a><a href="#originals">Originals</a><a href="#pilot">About</a><a href="#journey">Journey</a><a href="#credentials">Credentials</a><a href="#next">Contact</a>
   </div>
-  <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
+  <button class="me" id="me" type="button" aria-label="Switch profile"><span class="av p-vamsi" id="meAv"><img src="nuv.png" alt=""></span><span>▾</span></button>
 </nav>
 
-<!-- ═══ HERO: boot sequence ═══ -->
-<header class="hero" id="top">
-  <div class="hero-identity show">
-    <p class="eyebrow mono"><span class="status-led ok"></span>AVAILABLE FOR OPPORTUNITIES</p>
-    <p class="hero-prompt mono" id="heroPrompt" aria-hidden="true"></p>
-    <h1 class="hero-name mono" id="heroName"><span class="name-line">Upendra Vamsi</span><span class="name-line">Nallajarla</span></h1>
-    <h2 class="hero-role">Infrastructure&nbsp;<span class="gradient-text">Lead</span></h2>
-    <p class="hero-sub">6+ years building resilient, scalable infrastructure — 500+ servers, 99.95% uptime, 30% cost reduction — across
-      <span class="os-chip linux mono">🐧 Linux</span> and
-      <span class="os-chip windows mono">⊞ Windows</span>, on AWS, Azure &amp; GCP.</p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary">View infrastructure work</a>
-      <a href="https://drive.google.com/file/d/16Ef0GHQvxlYVQTCXu-LeoxMFOGZKF9jY/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-ghost mono">$ wget resume.pdf</a>
-      <a href="#contact" class="btn btn-ghost mono">$ contact --me</a>
+<!-- ═══ HERO BILLBOARD ═══ -->
+<style>
+.hero{position:relative;min-height:min(100svh,940px);display:flex;flex-direction:column;padding:110px max(4vw,16px) 0;overflow:hidden}
+.art{position:absolute;inset:0 0 0 36%;z-index:0}
+.art .glow{position:absolute;inset:0;background:radial-gradient(55% 60% at 55% 42%,#e5182b80,transparent 70%)}
+.racks{position:absolute;inset:9% 5% 20% 10%;display:flex;gap:4%;transform:perspective(1100px) rotateY(-20deg);transform-origin:right center}
+.rack{flex:1;display:flex;flex-direction:column;gap:5px;padding:9px;border:1px solid #2c2c38;border-radius:6px;background:linear-gradient(#18181f,#0c0c11);box-shadow:inset 0 0 0 4px #0f0f14,0 30px 60px #000}
+.u{flex:1;display:flex;align-items:center;gap:5px;padding:0 8px;border-top:1px solid #2e2e3b;border-radius:2px;background:#1b1b24}
+.u i{width:5px;height:5px;flex:none;border-radius:50%;background:var(--ok);box-shadow:0 0 7px var(--ok);animation:blink var(--t) var(--d) infinite steps(2,jump-none)}
+.u i.r{background:var(--red);box-shadow:0 0 8px var(--red)}.u i.a{background:#f0a531;box-shadow:0 0 7px #f0a531}
+.u b{flex:1;height:38%;opacity:.7;background:repeating-linear-gradient(90deg,#2c2c38 0 2px,transparent 2px 5px)}
+@keyframes blink{50%{opacity:.15}}
+.art .mark{position:absolute;left:47%;top:40%;z-index:3;width:clamp(150px,19vw,290px);transform:translate(-50%,-50%);filter:drop-shadow(0 0 26px #e5182b) drop-shadow(0 0 90px #e5182b99)}
+.art::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,var(--bg) 0%,#0d0d12a8 22%,transparent 55%),linear-gradient(0deg,var(--bg) 3%,#0d0d1299 26%,transparent 50%),linear-gradient(180deg,#0d0d12cc,transparent 20%)}
+.art .photo{position:absolute;right:4%;bottom:0;z-index:1;height:94%;width:auto;max-width:none;object-fit:cover;-webkit-mask:linear-gradient(0deg,transparent,#000 30%);mask:linear-gradient(0deg,transparent,#000 30%)}
+.has-photo .racks,.has-photo .mark{display:none}
+.copy{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;max-width:640px;padding-bottom:24px}
+.badge{display:flex;align-items:center;gap:10px;color:#ddd;font:700 12px/1 Inter;letter-spacing:.5em}.badge img{width:28px}
+.hero h1{margin:12px 0 0;font:400 clamp(110px,19vw,270px)/.8 var(--disp);letter-spacing:.01em;background:linear-gradient(180deg,#fff 35%,#f6c3c8 72%,#e5182b 120%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px #e5182b40)}
+.series{margin:8px 0 18px;color:var(--red);font:700 13px/1 Inter;letter-spacing:.55em}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;color:#ddd;font-size:14px}
+.meta .m{color:var(--ok);font-weight:700}.meta .box{padding:1px 6px;border:1px solid #8a8a96;font-size:12px}
+.genre{margin:14px 0 10px;color:#cfcfd6;font:700 12px/1.6 Inter;letter-spacing:.18em;text-transform:uppercase}
+.lede{max-width:52ch;margin:0 0 24px;color:#d8d8de;font-size:17px}.lede b{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.round{display:grid;place-items:center;width:46px;height:46px;border:2px solid #8a8a96;border-radius:50%;background:#0006;text-decoration:none}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#cfcfd6;font-size:13px}.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.rowh{position:relative;z-index:2;padding-bottom:20px}
+.rowh .hd h3{margin:0;font:700 20px/1.2 Inter}
+.ep{position:relative;flex:0 0 clamp(210px,21vw,290px);aspect-ratio:16/9;overflow:hidden;border-radius:6px;scroll-snap-align:start;text-decoration:none;box-shadow:0 0 0 1px #ffffff14;transition:transform .3s,box-shadow .3s}
+.ep:hover,.ep:focus-visible{transform:scale(1.05);z-index:3;box-shadow:0 14px 34px #000c,0 0 0 1px #fff3}
+.ep .gh{position:absolute;right:-4px;top:-18px;color:#ffffff14;font:400 130px/1 var(--disp)}
+.ep .lb{position:absolute;left:12px;right:12px;bottom:14px}
+.ep small{display:block;color:#ff5a68;font:700 10px/1 Inter;letter-spacing:.2em}
+.ep strong{display:block;margin-top:4px;font:400 26px/.95 var(--disp);letter-spacing:.02em}
+.ep .pl{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:32px;height:32px;border:1.5px solid #fff9;border-radius:50%;background:#0007}
+.ep .bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:#ffffff2e}.ep .bar i{display:block;height:100%;background:var(--red)}
+@media(max-width:760px){.art{inset:0}.art::after{background:linear-gradient(0deg,var(--bg) 30%,#0d0d12d9 55%,#0d0d1266 80%,#0d0d12cc)}.racks{inset:10% -10% 40% 0;opacity:.75}.art .mark{left:55%;top:24%}.hero{padding-top:130px}.copy{justify-content:flex-end;padding-top:24vh}.series{letter-spacing:.32em}}
+</style>
+<header class="hero" id="home">
+  <div class="art" id="art" aria-hidden="true">
+    <div class="glow"></div>
+    <div class="racks" data-racks="3"></div>
+    <img class="mark" src="nuv.png" alt="">
+  </div>
+  <div class="copy">
+    <div class="badge"><img src="nuv.png" alt="">SERIES</div>
+    <h1>VAMSI</h1>
+    <p class="series">THE INFRASTRUCTURE SERIES</p>
+    <div class="meta"><span class="m">99.95% uptime</span><span class="box">LEAD</span><span>7 years</span><span>·</span><span>3 Seasons</span><span>·</span><span>4 Originals</span><span>·</span><span>11 Certifications</span></div>
+    <p class="genre">Infrastructure Lead · Linux · Windows Server · AWS · Azure · GCP</p>
+    <p class="lede">Upendra Vamsi Nallajarla. 7 years building resilient, scalable infrastructure — <b>500+ servers</b>, <b>99.95% uptime</b>, <b>30% cost reduction</b> — across Linux and Windows, on AWS, Azure &amp; GCP.</p>
+    <div class="cta">
+      <button class="btn w" id="playIntro" type="button"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Play intro</button>
+      <a class="btn g" href="https://drive.google.com/file/d/16Ef0GHQvxlYVQTCXu-LeoxMFOGZKF9jY/view?usp=drive_link" target="_blank" rel="noopener" data-view data-embed="https://drive.google.com/file/d/16Ef0GHQvxlYVQTCXu-LeoxMFOGZKF9jY/preview" data-kicker="Resume" data-title="Upendra Vamsi Nallajarla — Resume"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>View resume</a>
+      <a class="round" href="#pilot" aria-label="More about Vamsi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 11v6M12 7.5v.5"/></svg></a>
+    </div>
+    <span class="live">Available for opportunities · Gachibowli, Hyderabad</span>
+  </div>
+  <div class="rowh" data-row>
+    <div class="hd"><h3>Continue Exploring</h3><div class="arrows"><button type="button" data-dir="-1" aria-label="Scroll left">‹</button><button type="button" data-dir="1" aria-label="Scroll right">›</button></div></div>
+    <div class="track" id="cont" tabindex="0" aria-label="Sections">
+      <a class="ep g5" href="#story" data-k="story"><span class="gh">CV</span><span class="pl">▶</span><span class="lb"><small>EPISODE 01</small><strong>The Full Story</strong></span><span class="bar"><i style="width:72%"></i></span></a>
+      <a class="ep g8" href="#moments" data-k="moments"><span class="gh">★</span><span class="pl">▶</span><span class="lb"><small>EPISODE 02</small><strong>Top Moments</strong></span><span class="bar"><i style="width:45%"></i></span></a>
+      <a class="ep g4" href="#credentials" data-k="credentials"><span class="gh">11</span><span class="pl">▶</span><span class="lb"><small>EPISODE 03</small><strong>Credentials</strong></span><span class="bar"><i style="width:30%"></i></span></a>
+      <a class="ep g1" href="#genres" data-k="genres"><span class="gh">18</span><span class="pl">▶</span><span class="lb"><small>EPISODE 04</small><strong>Skill Universe</strong></span><span class="bar"><i style="width:60%"></i></span></a>
+      <a class="ep g3" href="#originals" data-k="originals"><span class="gh">04</span><span class="pl">▶</span><span class="lb"><small>EPISODE 05</small><strong>Originals</strong></span><span class="bar"><i style="width:20%"></i></span></a>
+      <a class="ep g6" href="#pilot" data-k="pilot"><span class="gh">S1</span><span class="pl">▶</span><span class="lb"><small>EPISODE 06</small><strong>The Pilot</strong></span><span class="bar"><i style="width:85%"></i></span></a>
+      <a class="ep g2" href="#journey" data-k="journey"><span class="gh">S3</span><span class="pl">▶</span><span class="lb"><small>EPISODE 07</small><strong>My Journey</strong></span><span class="bar"><i style="width:50%"></i></span></a>
+      <a class="ep g7" href="#picks" data-k="picks"><span class="gh">5</span><span class="pl">▶</span><span class="lb"><small>EPISODE 08</small><strong>Top Picks</strong></span><span class="bar"><i style="width:15%"></i></span></a>
+      <a class="ep g3" href="#next" data-k="next"><span class="gh">…</span><span class="pl">▶</span><span class="lb"><small>EPISODE 09</small><strong>To Be Continued</strong></span><span class="bar"><i style="width:5%"></i></span></a>
     </div>
   </div>
-
-  <div class="scroll-hint mono" aria-hidden="true">scroll ▾</div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ═══ ABOUT ═══ -->
-<section class="section" id="about">
-  <div class="section-head reveal">
-    <span class="section-tag mono">## about</span>
-    <h2>The person behind the uptime</h2>
-  </div>
-  <div class="about-grid">
-    <div class="about-text reveal">
-      <p>I'm an Infrastructure Lead with a passion for building robust, scalable systems that drive business success. Over the past <strong>6+ years</strong>, I've specialized in designing and maintaining high-availability infrastructure across <strong>Linux</strong> and <strong>Windows</strong> environments, cloud platforms, and virtualized systems.</p>
-      <p>What drives me is the challenge of optimizing complex systems and implementing automation that transforms operational efficiency. I believe in proactive infrastructure management — where monitoring, security, and performance optimization aren't afterthoughts; they're foundational principles.</p>
-      <p>Currently focused on cloud-native architectures, infrastructure-as-code practices, and cost optimization strategies that deliver measurable business value: expert in multi-cloud environments (AWS, Azure, GCP), a proven track record in cost optimization, and experience leading cross-functional technical teams.</p>
-    </div>
-    <div class="neofetch reveal mono" aria-label="System info card">
-      <div class="nf-row"><span class="nf-key">user</span><span class="nf-val">vamsi@infra</span></div>
-      <div class="nf-row"><span class="nf-key">role</span><span class="nf-val">Infrastructure Lead</span></div>
-      <div class="nf-row"><span class="nf-key">os</span><span class="nf-val">Linux · Windows Server</span></div>
-      <div class="nf-row"><span class="nf-key">cloud</span><span class="nf-val">AWS · Azure · GCP</span></div>
-      <div class="nf-row"><span class="nf-key">shells</span><span class="nf-val">bash · PowerShell</span></div>
-      <div class="nf-row"><span class="nf-key">uptime</span><span class="nf-val" id="careerUptime">6+ yrs · 99.95%</span></div>
-      <div class="nf-row"><span class="nf-key">fleet</span><span class="nf-val">500+ servers</span></div>
-      <div class="nf-row"><span class="nf-key">location</span><span class="nf-val">Gachibowli, Hyderabad</span></div>
-      <div class="nf-row"><span class="nf-key">status</span><span class="nf-val ok">● available</span></div>
-      <div class="nf-palette">
-        <span></span><span></span><span></span><span></span><span></span><span></span>
+<!-- ═══ THE FULL STORY ═══ -->
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;margin-top:28px}
+.sheet{padding:clamp(20px,3vw,40px);border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+.sheet header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.sheet h3{margin:0;font:400 clamp(30px,3.4vw,44px)/.95 var(--disp);letter-spacing:.02em}
+.sheet header p{margin:6px 0 0;color:var(--red);font:700 12px/1 Inter;letter-spacing:.16em}
+.ct{color:var(--mute);font-size:13px;line-height:1.7;text-align:right}.ct a{text-decoration:none}.ct a:hover{color:#fff}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;margin-top:24px}
+.sheet h4{margin:0 0 12px;color:var(--red);font:700 12px/1 Inter;letter-spacing:.2em;text-transform:uppercase}
+.sheet h4+*{margin-top:0}.blk{margin-bottom:26px}
+.job{margin-bottom:16px}.job b{display:block}.job span{color:var(--mute);font-size:14px}
+.sheet ul{margin:6px 0 0;padding-left:18px;color:#cfcfd6;font-size:14px}.sheet li{margin:3px 0}
+.kv{margin:0 0 10px;font-size:14px;color:#cfcfd6}.kv b{color:#fff}
+.side{position:sticky;top:92px;align-self:start;padding:26px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(160deg,#2a0e15,var(--bg2) 60%)}
+.side .q{margin:0 0 10px;font:italic 400 32px/1.08 var(--serif)}
+.side p{margin:0 0 20px;color:var(--mute);font-size:14px}
+.side .btn{width:100%;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;text-align:center}
+.stats b{display:block;font:400 32px/1 var(--disp)}.stats span{color:var(--dim);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:960px){.story{grid-template-columns:1fr}.side{position:static}}
+@media(max-width:640px){.cols{grid-template-columns:1fr;gap:0}.ct{text-align:left}}
+</style>
+<section class="band" id="story" data-k="story">
+  <p class="eyebrow">The screenplay</p>
+  <h2 class="title">The Full Story</h2>
+  <div class="story">
+    <article class="sheet">
+      <header>
+        <div><h3>Upendra Vamsi Nallajarla</h3><p>INFRASTRUCTURE LEAD</p></div>
+        <div class="ct"><a href="mailto:upendra.nallajarla8055@gmail.com">upendra.nallajarla8055@gmail.com</a><br><a href="tel:+919059703951">+91 90597 03951</a><br>Gachibowli, Hyderabad</div>
+      </header>
+      <div class="cols">
+        <div>
+          <div class="blk"><h4>Work experience</h4>
+            <div class="job"><b>Infrastructure Lead — Vividminds Technologies</b><span>Current · SaaS platform infrastructure strategy &amp; operations</span>
+              <ul><li>500+ Linux servers across multiple data centers at 99.9% availability</li><li>Load-balancing architecture for 99.95% application uptime</li><li>30% cut in infrastructure spend; MTTR down 40%</li></ul></div>
+            <div class="job"><b>Linux Administrator — Kyndryl India</b><span>Large-scale Linux, 24/7 operations</span>
+              <ul><li>200+ Linux servers; incident &amp; change management with 24/7 NOC</li><li>Ansible Tower automation; manual work down 60%</li></ul></div>
+            <div class="job"><b>System Administrator — Brandwidth Technologies</b><span>Monitoring, security compliance, backup</span>
+              <ul><li>Real-time alerting cut incident detection time by 50%</li><li>Load balancers, patch cycles, backup &amp; DR procedures</li></ul></div>
+          </div>
+          <div class="blk"><h4>Projects</h4>
+            <p class="kv"><b>Multi-Cloud Migration</b> — AWS, Azure, GCP · 70+ systems · 30% savings</p>
+            <p class="kv"><b>Enterprise Monitoring Platform</b> — Grafana, Datadog · 25 dashboards</p>
+            <p class="kv"><b>Infrastructure Automation Framework</b> — Ansible Tower · 20+ playbooks</p>
+            <p class="kv"><b>Security &amp; Compliance Overhaul</b> — patching, access control · 100% compliance</p>
+          </div>
+        </div>
+        <div>
+          <div class="blk"><h4>Skills</h4>
+            <p class="kv"><b>OS</b> — Ubuntu/Debian, RHEL/CentOS, Windows Server 2016/2019/2022</p>
+            <p class="kv"><b>Cloud</b> — AWS, GCP, Azure, VMware, Hyper-V</p>
+            <p class="kv"><b>Automation</b> — Ansible, bash, PowerShell</p>
+            <p class="kv"><b>Observability</b> — Grafana, Prometheus, Datadog</p>
+            <p class="kv"><b>Network &amp; security</b> — load balancing, firewalls, compliance</p>
+            <p class="kv"><b>Resilience</b> — backups, high availability, DR planning</p>
+          </div>
+          <div class="blk"><h4>Certifications</h4>
+            <ul><li>AWS Cloud Assessment — LearnTube.ai</li><li>CompTIA Cloud+ Advanced · Linux Network Administrator — Alison</li><li>AWS S3 Basics · AWS CloudFront &amp; S3 — Coursera</li><li>Red Hat Ansible Essentials · Introduction to Ansible · Cyber Security · Data Privacy — Kyndryl</li><li>GIRP Attestation — Cyber Safety</li><li>PGDCA — CyberWorld</li></ul>
+          </div>
+        </div>
       </div>
+    </article>
+    <aside class="side">
+      <p class="q">Every episode, on one page.</p>
+      <p>Experience, projects, skills and eleven certifications — read it here or take the full resume with you.</p>
+      <a class="btn w" href="https://drive.google.com/file/d/16Ef0GHQvxlYVQTCXu-LeoxMFOGZKF9jY/view?usp=drive_link" target="_blank" rel="noopener" data-view data-embed="https://drive.google.com/file/d/16Ef0GHQvxlYVQTCXu-LeoxMFOGZKF9jY/preview" data-kicker="Resume" data-title="Upendra Vamsi Nallajarla — Resume">▶ View full resume</a>
+      <a class="btn o" href="#next">Get in touch</a>
+      <div class="stats"><div><b>7</b><span>Years</span></div><div><b>500+</b><span>Servers</span></div><div><b>99.95</b><span>% uptime</span></div></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ═══ TOP MOMENTS ═══ -->
+<style>
+.aw{flex:0 0 232px;min-height:320px;padding:24px 18px;scroll-snap-align:start;text-align:center;border:1px solid #d9b45a59;border-radius:12px;background:radial-gradient(120% 70% at 50% 0%,#d9b45a2e,transparent 60%),#14120d;transition:transform .3s,border-color .3s}
+.aw:hover{transform:translateY(-6px);border-color:#d9b45acc}
+.aw .lr{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--gold);font:700 10px/1.3 Inter;letter-spacing:.18em;text-transform:uppercase}
+.aw .lr svg{width:16px;height:38px;flex:none}.aw .lr svg:last-child{transform:scaleX(-1)}
+.aw b{display:block;margin:20px 0 8px;font:400 52px/.95 var(--disp);background:linear-gradient(#fff6dc,#d9b45a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.aw .k{color:var(--gold);font:700 11px/1.3 Inter;letter-spacing:.16em;text-transform:uppercase}
+.aw p{margin:12px 0 0;color:var(--mute);font-size:14px;line-height:1.5}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="laurel" viewBox="0 0 20 46"><path d="M15 44C6 36 3 21 10 3" fill="none" stroke="currentColor" stroke-width="1.4"/><g fill="currentColor"><ellipse cx="7" cy="37" rx="3.4" ry="1.5" transform="rotate(-35 7 37)"/><ellipse cx="4.6" cy="29" rx="3.4" ry="1.5" transform="rotate(-50 4.6 29)"/><ellipse cx="3.8" cy="21" rx="3.4" ry="1.5" transform="rotate(-65 3.8 21)"/><ellipse cx="4.8" cy="13" rx="3.4" ry="1.5" transform="rotate(-80 4.8 13)"/><ellipse cx="13" cy="33" rx="3.2" ry="1.4" transform="rotate(30 13 33)"/><ellipse cx="11" cy="24" rx="3.2" ry="1.4" transform="rotate(20 11 24)"/><ellipse cx="11" cy="15" rx="3.2" ry="1.4" transform="rotate(10 11 15)"/><ellipse cx="10" cy="4" rx="1.6" ry="3"/></g></symbol></defs></svg>
+<section class="band" id="moments" data-k="moments">
+  <div class="hd"><div><p class="eyebrow">Awards season</p><h2 class="title">Top Moments</h2></div><p class="note">The numbers that defined each season, straight from the job.</p></div>
+  <div data-row>
+    <div class="track" tabindex="0" aria-label="Top moments">
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Fleet command<svg><use href="#laurel"/></svg></div><b>500+ Servers</b><div class="k">Vividminds Technologies</div><p>Administered 500+ Linux servers across multiple data centers at 99.9% availability.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>High availability<svg><use href="#laurel"/></svg></div><b>99.95% Uptime</b><div class="k">Load-balancing architecture</div><p>Designed and deployed load balancing that kept applications up 99.95% of the time.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Cost optimization<svg><use href="#laurel"/></svg></div><b>30% Saved</b><div class="k">Infrastructure spend</div><p>Virtualization, containerization and cloud migration cut infrastructure spending by 30%.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Observability<svg><use href="#laurel"/></svg></div><b>−40% MTTR</b><div class="k">Grafana + Datadog</div><p>Monitoring with real-time alerting brought mean time to recovery down by 40%.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Automation<svg><use href="#laurel"/></svg></div><b>60% Less Toil</b><div class="k">Kyndryl India</div><p>CRON and at-job automation reduced manual intervention by 60%.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Fast response<svg><use href="#laurel"/></svg></div><b>50% Faster</b><div class="k">Brandwidth Technologies</div><p>A real-time alerting system halved incident detection time.</p></article>
+      <article class="aw"><div class="lr"><svg><use href="#laurel"/></svg>Security<svg><use href="#laurel"/></svg></div><b>100% Compliant</b><div class="k">Compliance overhaul</div><p>Automated patching, access controls and four audits a year.</p></article>
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Scroll left">‹</button><button type="button" data-dir="1" aria-label="Scroll right">›</button></div>
+  </div>
+</section>
+
+<!-- ═══ CREDENTIALS ═══ -->
+<style>
+.ctop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px}
+.ctop h3{margin:0;font:600 22px/1.2 Inter}.ctop h3 span{color:var(--dim);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:transparent;color:#cfcfd6;font-size:13px;font-weight:500;cursor:pointer}
+.chip:hover{border-color:#555}.chip[aria-pressed=true]{background:#fff;border-color:#fff;color:#000}
+.cert{position:relative;flex:0 0 236px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:18px;scroll-snap-align:start;border:1px solid var(--line);border-radius:10px;background:var(--bg2);text-decoration:none;transition:transform .25s,border-color .25s}
+.cert:hover{transform:translateY(-4px);border-color:#4a4a57}.cert[hidden]{display:none}
+.cert small{color:#ff5a68;font:700 10px/1 Inter;letter-spacing:.2em;text-transform:uppercase}
+.cert strong{font-size:16px;line-height:1.3}.cert em{color:var(--dim);font-size:12px;font-style:normal;font-weight:600}
+.cert::after{content:"↗";position:absolute;top:14px;right:16px;color:var(--dim)}
+.allc{margin-top:4px}
+</style>
+<section class="band" id="credentials" data-k="credentials">
+  <p class="eyebrow">Verified</p>
+  <h2 class="title">Credentials</h2>
+  <div class="ctop">
+    <h3>Certified · <span id="ccount">11 credentials</span></h3>
+    <div class="chips" id="chips"><button class="chip" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="Kyndryl" aria-pressed="false">Kyndryl</button><button class="chip" type="button" data-f="Coursera" aria-pressed="false">Coursera</button><button class="chip" type="button" data-f="Alison" aria-pressed="false">Alison</button><button class="chip" type="button" data-f="Learntube.ai" aria-pressed="false">Learntube.ai</button><button class="chip" type="button" data-f="CyberWorld" aria-pressed="false">CyberWorld</button></div>
+  </div>
+  <div data-row>
+    <div class="track" id="certs" tabindex="0" aria-label="Certifications">
+      <a class="cert" data-i="Learntube.ai" href="certificates/aws-cloud-assessment-learntube.pdf" target="_blank" rel="noopener" data-view data-kicker="LearnTube.ai · Issued Sep 2025" data-title="AWS Cloud Assessment"><small>LearnTube.ai</small><strong>AWS Cloud Assessment</strong><em>Issued Sep 2025</em></a>
+      <a class="cert" data-i="Alison" href="certificates/comptia-cloud-plus-advanced-alison.pdf" target="_blank" rel="noopener" data-view data-kicker="Alison · Issued Jul 2025" data-title="CompTIA Cloud+ Advanced"><small>Alison</small><strong>CompTIA Cloud+ Advanced</strong><em>Issued Jul 2025</em></a>
+      <a class="cert" data-i="Alison" href="certificates/linux-network-administrator-alison.pdf" target="_blank" rel="noopener" data-view data-kicker="Alison · Issued Sep 2023" data-title="Linux Network Administrator"><small>Alison</small><strong>Linux Network Administrator</strong><em>Issued Sep 2023</em></a>
+      <a class="cert" data-i="Coursera" href="certificates/aws-s3-basics-coursera.pdf" target="_blank" rel="noopener" data-view data-kicker="Coursera · Issued Jul 2026" data-title="AWS S3 Basics"><small>Coursera</small><strong>AWS S3 Basics</strong><em>Issued Jul 2026</em></a>
+      <a class="cert" data-i="Coursera" href="certificates/aws-cloudfront-s3-coursera.pdf" target="_blank" rel="noopener" data-view data-kicker="Coursera · Issued Jul 2026" data-title="AWS CloudFront: Serve Content from Multiple S3 Buckets"><small>Coursera</small><strong>AWS CloudFront: Serve Content from Multiple S3 Buckets</strong><em>Issued Jul 2026</em></a>
+      <a class="cert" data-i="Kyndryl" href="certificates/red-hat-ansible-essentials.pdf" target="_blank" rel="noopener" data-view data-kicker="Kyndryl · Issued Feb 2022" data-title="Red Hat Ansible Essentials: Simplicity in Automation"><small>Kyndryl</small><strong>Red Hat Ansible Essentials: Simplicity in Automation</strong><em>Issued Feb 2022</em></a>
+      <a class="cert" data-i="Kyndryl" href="certificates/introduction-to-ansible.pdf" target="_blank" rel="noopener" data-view data-kicker="Kyndryl · O&#39;Reilly · Issued Jun 2022" data-title="Introduction to Ansible"><small>Kyndryl · O&#39;Reilly</small><strong>Introduction to Ansible</strong><em>Issued Jun 2022</em></a>
+      <a class="cert" data-i="Kyndryl" href="certificates/kyndryl-cyber-security-education.pdf" target="_blank" rel="noopener" data-view data-kicker="Kyndryl · Issued Nov 2021" data-title="Cyber Security Education"><small>Kyndryl</small><strong>Cyber Security Education</strong><em>Issued Nov 2021</em></a>
+      <a class="cert" data-i="Kyndryl" href="certificates/kyndryl-data-privacy-education.pdf" target="_blank" rel="noopener" data-view data-kicker="Kyndryl · Issued Nov 2021" data-title="Data Privacy Education"><small>Kyndryl</small><strong>Data Privacy Education</strong><em>Issued Nov 2021</em></a>
+      <a class="cert" data-i="GIRP" href="certificates/girp-attestation-cyber-safety.png" target="_blank" rel="noopener" data-view data-kicker="Attestation · Issued Dec 2021" data-title="GIRP Attestation — Cyber Safety"><small>Attestation</small><strong>GIRP Attestation — Cyber Safety</strong><em>Issued Dec 2021</em></a>
+      <a class="cert" data-i="CyberWorld" href="certificates/pgdca-cyberworld.pdf" target="_blank" rel="noopener" data-view data-kicker="CyberWorld · Issued Dec 2014" data-title="PGDCA — Post Graduate Diploma in Computer Applications"><small>CyberWorld</small><strong>PGDCA — Post Graduate Diploma in Computer Applications</strong><em>Issued Dec 2014</em></a>
+    </div>
+    <div class="hd"><span class="note">Tap any card to open the certificate.</span><div class="arrows"><button type="button" data-dir="-1" aria-label="Scroll left">‹</button><button type="button" data-dir="1" aria-label="Scroll right">›</button></div></div>
+  </div>
+</section>
+
+<!-- ═══ SKILL UNIVERSE ═══ -->
+<style>
+.su{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;margin-top:28px}
+.gl{display:flex;flex-direction:column;gap:2px}
+.gn{min-height:44px;padding:12px 16px;border:0;border-left:3px solid transparent;border-radius:0 8px 8px 0;background:transparent;text-align:left;cursor:pointer}
+.gn b{display:block;color:#7c7c8a;font:400 26px/1 var(--disp);letter-spacing:.02em}.gn span{color:var(--dim);font-size:12px}
+.gn:hover b{color:#cfcfd6}.gn[aria-selected=true]{border-left-color:var(--red);background:linear-gradient(90deg,#3a1019,transparent)}.gn[aria-selected=true] b{color:#fff}
+.pnl[hidden]{display:none}.pnl>p{margin:0 0 14px;color:var(--mute);font-size:14px}.pnl>p b{color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.tile{position:relative;min-height:168px;padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);outline:none;cursor:default;transition:transform .25s,border-color .25s,border-radius .2s}
+.tile:hover,.tile:focus,.tile:focus-within{z-index:6;transform:scale(1.04);border-color:#4a4a57;border-radius:10px 10px 0 0;box-shadow:0 20px 50px #000c}
+.tile:focus-visible{border-color:#fff}
+.tile .more{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:26px;height:26px;border:1.5px solid #5a5a66;border-radius:50%;color:#cfcfd6;font-size:13px;line-height:1;transition:transform .25s}
+.tile:hover .more,.tile:focus .more,.tile:focus-within .more{transform:rotate(180deg);border-color:#fff}
+.pop{position:absolute;left:-1px;right:-1px;top:calc(100% - 6px);min-width:250px;padding:6px 20px 18px;border:1px solid #4a4a57;border-top:0;border-radius:0 0 10px 10px;background:var(--bg2);box-shadow:0 24px 50px #000c;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+.tile:hover .pop,.tile:focus .pop,.tile:focus-within .pop{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+.pop b{display:block;padding-top:12px;border-top:1px solid var(--line);color:#ff5a68;font:700 10px/1 Inter;letter-spacing:.2em;text-transform:uppercase}
+.pop ul{margin:10px 0 0;padding:0;list-style:none}
+.pop li{position:relative;margin:7px 0 0;padding-left:16px;color:#d4d4dc;font-size:13.5px;line-height:1.45}
+.pop li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--red)}
+.tile .bar{margin-right:40px}
+@media(hover:none){.tile:hover,.tile:focus,.tile:focus-within{transform:none}}
+.mono{display:grid;place-items:center;width:40px;height:40px;border-radius:7px;background:linear-gradient(135deg,#ff3b4c,#8f0b17);font:400 21px/1 var(--disp);letter-spacing:.04em}
+.tile h5{margin:14px 0 2px;font:600 16px/1.3 Inter}.tile .mt{color:var(--ok);font-size:13px;font-weight:700}
+.tile .bar{height:3px;margin-top:12px;background:#ffffff1a}.tile .bar i{display:block;height:100%;background:var(--red)}
+.tile .tag{position:absolute;top:16px;right:16px;padding:4px 7px;border-radius:3px;background:var(--red);font:700 10px/1 Inter;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:820px){.su{grid-template-columns:1fr}.gl{flex-direction:row;overflow-x:auto;scrollbar-width:none;gap:6px}.gn{flex:none;border-left:0;border-bottom:3px solid transparent;border-radius:8px 8px 0 0}.gn[aria-selected=true]{border-bottom-color:var(--red);background:#3a101966}.gn span{display:none}}
+</style>
+<section class="band" id="genres" data-k="genres">
+  <div class="hd"><div><p class="eyebrow">Genres</p><h2 class="title">My Skill Universe</h2></div><p class="note">Pick a genre, then hover or tap a title for its key activities. Match score = hands-on depth.</p></div>
+  <div class="su">
+    <div class="gl" role="tablist" aria-label="Skill genres" aria-orientation="vertical">
+      <button class="gn" role="tab" id="t-os" aria-controls="p-os" aria-selected="true" type="button"><b>Operating Systems</b><span>3 titles · Linux &amp; Windows Server</span></button>
+      <button class="gn" role="tab" id="t-cl" aria-controls="p-cl" aria-selected="false" tabindex="-1" type="button"><b>Cloud &amp; Infra</b><span>4 titles · Multi-cloud &amp; virtualization</span></button>
+      <button class="gn" role="tab" id="t-au" aria-controls="p-au" aria-selected="false" tabindex="-1" type="button"><b>Automation &amp; IaC</b><span>3 titles · Less toil, fewer errors</span></button>
+      <button class="gn" role="tab" id="t-mo" aria-controls="p-mo" aria-selected="false" tabindex="-1" type="button"><b>Monitoring</b><span>3 titles · Observability &amp; alerting</span></button>
+      <button class="gn" role="tab" id="t-ns" aria-controls="p-ns" aria-selected="false" tabindex="-1" type="button"><b>Network &amp; Security</b><span>3 titles · Traffic, firewalls, compliance</span></button>
+      <button class="gn" role="tab" id="t-dr" aria-controls="p-dr" aria-selected="false" tabindex="-1" type="button"><b>Backup &amp; DR</b><span>3 titles · Resilience by design</span></button>
+    </div>
+    <div>
+      <div class="pnl" id="p-os" role="tabpanel" aria-labelledby="t-os"><p><b>Operating Systems</b> — the fleet's home turf.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">UB</span><h5>Ubuntu / Debian</h5><span class="mt">95% match</span><div class="bar"><i style="width:95%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Ran a 500+ server Linux fleet across multiple data centres at 99.9% availability</li><li>Security patching and planned update cycles across production</li><li>Capacity planning: assessed needs and decommissioned unused servers</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">WS</span><h5>Windows Server 2016 / 2019 / 2022</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>High-availability Windows Server estates run alongside Linux</li><li>Patch cycles with priority security updates</li><li>Backup, recovery and access-control audits</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">RH</span><h5>RHEL / CentOS</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>200+ servers in 24/7 operations with the NOC at Kyndryl</li><li>Packages via RPM/YUM, storage with LVM, remote admin over SSH, SCP and RSYNC</li><li>Users and groups hardened with ACLs, setuid/setgid and sticky bits</li></ul></div></div></div></div>
+      <div class="pnl" id="p-cl" role="tabpanel" aria-labelledby="t-cl" hidden><p><b>Cloud &amp; Infrastructure</b> — on-prem, hybrid and three clouds.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">VM</span><h5>VMware / Hyper-V</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Virtualization and consolidation behind a 30% cut in infrastructure spend</li><li>Capacity assessments and retiring unused hosts</li><li>Backup and recovery procedures for virtualized production</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">AW</span><h5>AWS</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Hybrid-cloud migration of 70+ systems across AWS, Azure and GCP</li><li>Placed each workload by cost and performance</li><li>Certified: AWS Cloud Assessment, S3 Basics, CloudFront &amp; S3</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">GC</span><h5>GCP</h5><span class="mt">70% match</span><div class="bar"><i style="width:70%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Part of the multi-cloud migration: 70+ systems in 6 months</li><li>Workloads placed on GCP where cost and performance fit</li><li>Contributed to the 30% infrastructure cost saving</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">AZ</span><h5>Azure</h5><span class="mt">55% match</span><div class="bar"><i style="width:55%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Cloud migration projects across AWS, Azure and GCP</li><li>Hybrid architecture balancing on-prem and cloud workloads</li><li>Workload placement driven by cost and performance</li></ul></div></div></div></div>
+      <div class="pnl" id="p-au" role="tabpanel" aria-labelledby="t-au" hidden><p><b>Automation &amp; IaC</b> — if it runs twice, it gets a playbook.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">AN</span><h5>Ansible</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Ansible Tower playbooks for automated configuration and updates</li><li>Automation framework: 20+ playbooks, 60% time saved, 75% fewer errors</li><li>Certified: Red Hat Ansible Essentials, Introduction to Ansible</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">SH</span><h5>Shell scripting (bash)</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>CRON and at-job automation that cut manual work by 60%</li><li>Daily health-check scripts for servers and storage</li><li>Password-less SSH between servers for scripted administration</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">PS</span><h5>PowerShell</h5><span class="mt">75% match</span><div class="bar"><i style="width:75%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Routine Windows Server administration and maintenance</li><li>Scripted configuration on Windows hosts</li><li>Complements Ansible for mixed Linux/Windows estates</li></ul></div></div></div></div>
+      <div class="pnl" id="p-mo" role="tabpanel" aria-labelledby="t-mo" hidden><p><b>Monitoring &amp; Observability</b> — see it before users do.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">GR</span><h5>Grafana</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>25 custom dashboards giving real-time visibility across 500+ servers</li><li>Centralized monitoring platform for the whole estate</li><li>Part of the stack that cut MTTR by 40%</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">PR</span><h5>Prometheus</h5><span class="mt">80% match</span><div class="bar"><i style="width:80%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Metrics collection feeding Grafana dashboards</li><li>Alert rules within a 150+ alert monitoring setup</li><li>Faster detection of high CPU, memory and disk events</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">DD</span><h5>Datadog</h5><span class="mt">60% match</span><div class="bar"><i style="width:60%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Real-time alerting alongside Grafana</li><li>Helped bring mean time to recovery down by 40%</li><li>Visibility for incident and change management</li></ul></div></div></div></div>
+      <div class="pnl" id="p-ns" role="tabpanel" aria-labelledby="t-ns" hidden><p><b>Networking &amp; Security</b> — traffic in, threats out.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">LB</span><h5>Load Balancing</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Designed the load-balancing architecture behind 99.95% uptime</li><li>Set up and managed load balancers for reliable, highly available apps</li><li>Traffic distribution across application servers</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">FW</span><h5>Firewall Management</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Network access audits as part of the compliance framework</li><li>Access control across servers and environments</li><li>Security reviews feeding regular audits</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">SC</span><h5>Security Compliance</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Compliance framework with automated patching: 100% compliance</li><li>Patch time down 70%, with four audits a year</li><li>Certified: Kyndryl Cyber Security and Data Privacy</li></ul></div></div></div></div>
+      <div class="pnl" id="p-dr" role="tabpanel" aria-labelledby="t-dr" hidden><p><b>Backup &amp; Disaster Recovery</b> — the plan for the worst day.</p><div class="tiles">
+        <div class="tile" tabindex="0"><span class="tag">Headliner</span><span class="mono">BK</span><h5>Backup Solutions</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Backup and recovery procedures protecting production data</li><li>Backup strategies across Linux and Windows systems</li><li>Regular checks that backups are complete and restorable</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">HA</span><h5>High Availability</h5><span class="mt">90% match</span><div class="bar"><i style="width:90%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>99.95% application uptime through load-balanced architecture</li><li>99.9% availability across 500+ servers in multiple data centres</li><li>24/7 operations with fast incident escalation</li></ul></div></div>
+        <div class="tile" tabindex="0"><span class="mono">DR</span><h5>DR Planning</h5><span class="mt">85% match</span><div class="bar"><i style="width:85%"></i></div><span class="more" aria-hidden="true">⌄</span><div class="pop"><b>Key activities</b><ul><li>Disaster recovery procedures that kept data intact</li><li>Recovery planning built into the backup strategy</li><li>Part of the security and compliance framework</li></ul></div></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- ═══ SKILLS: htop style ═══ -->
-<section class="section" id="skills">
-  <div class="section-head reveal">
-    <span class="section-tag mono">## skills — htop -u vamsi</span>
-    <h2>Core competencies</h2>
-  </div>
-  <div class="skills-grid">
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">🐧</span> Operating Systems</h3>
-      <div class="meter" data-level="95"><div class="meter-label mono"><span>Ubuntu / Debian</span><span class="pct">95%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>Windows Server 2016 / 2019 / 2022</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>RHEL / CentOS</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">☁</span> Cloud & Infrastructure</h3>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>VMware / Hyper-V</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>AWS</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="70"><div class="meter-label mono"><span>GCP</span><span class="pct">70%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="55"><div class="meter-label mono"><span>Azure</span><span class="pct">55%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">⚙</span> Automation & IaC</h3>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>Ansible</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>Shell scripting (bash)</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="75"><div class="meter-label mono"><span>PowerShell</span><span class="pct">75%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">📈</span> Monitoring & Observability</h3>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>Grafana</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="80"><div class="meter-label mono"><span>Prometheus</span><span class="pct">80%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="60"><div class="meter-label mono"><span>Datadog</span><span class="pct">60%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">🛡</span> Networking & Security</h3>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>Load Balancing</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>Firewall Management</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>Security Compliance</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-    <div class="skill-group reveal">
-      <h3 class="mono"><span class="glyph">💾</span> Backup & Disaster Recovery</h3>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>Backup Solutions</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="90"><div class="meter-label mono"><span>High Availability</span><span class="pct">90%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-      <div class="meter" data-level="85"><div class="meter-label mono"><span>DR Planning</span><span class="pct">85%</span></div><div class="meter-track"><div class="meter-fill"></div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ EXPERIENCE: journalctl ═══ -->
-<section class="section" id="experience">
-  <div class="section-head reveal">
-    <span class="section-tag mono">## experience — journalctl -u career --reverse</span>
-    <h2>Service history</h2>
-  </div>
-  <div class="journal">
-    <article class="log-entry reveal">
-      <div class="log-meta mono"><span class="log-time">current</span><span class="log-level ok">RUNNING</span></div>
-      <div class="log-head">
-        <span class="log-logo"><img src="/vividminds.png" alt="Vividminds Technologies logo" loading="lazy"></span>
-        <h3>Infrastructure Lead</h3> · <h2 class="log-co">Vividminds Technologies</h2>
+<!-- ═══ ORIGINALS ═══ -->
+<style>
+.og{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:center;margin-top:8px}
+.og .intro p{margin:16px 0;color:var(--mute)}.og .intro small{color:var(--dim);font:700 11px/1 Inter;letter-spacing:.24em}
+.oc{position:relative;flex:0 0 clamp(282px,30vw,390px);min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;overflow:hidden;scroll-snap-align:start;border:1px solid #ffffff17;border-radius:14px}
+.oc .ill{position:absolute;right:-8%;top:3%;width:72%;opacity:.55;filter:drop-shadow(0 0 12px #fff6)}
+.oc::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 28%,#000000d9 72%)}
+.oc>*:not(.ill){position:relative;z-index:1}
+.ob{position:absolute!important;top:20px;left:22px;display:flex;align-items:center;gap:8px;color:#fff;font:700 10px/1 Inter;letter-spacing:.3em}.ob img{width:22px}
+.oc .gtag{color:#ffd0d4;font:700 11px/1.4 Inter;letter-spacing:.16em;text-transform:uppercase}
+.oc h3{margin:6px 0 10px;font:400 clamp(38px,3.6vw,50px)/.9 var(--disp);letter-spacing:.01em}
+.oc p{margin:0;color:#dcdce2;font-size:14px}
+.ost{display:flex;gap:18px;margin:16px 0 0;padding-top:14px;border-top:1px solid #ffffff26}
+.ost b{display:block;font:400 28px/1 var(--disp)}.ost span{color:#b9b9c4;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.ocm{flex:0 0 220px;display:grid;place-items:center;align-content:center;gap:10px;min-height:520px;padding:20px;scroll-snap-align:start;border:1px dashed #3a3a46;border-radius:14px;text-align:center;text-decoration:none}
+.ocm b{font:400 34px/1 var(--disp)}.ocm span{color:var(--dim);font-size:13px}.ocm:hover{border-color:#fff}
+.prog{position:relative;height:2px;margin-top:6px;background:#ffffff22}.prog i{position:absolute;left:0;top:-1px;height:4px;width:0;border-radius:2px;background:var(--red);box-shadow:0 0 10px var(--red)}
+@media(max-width:900px){.og{grid-template-columns:1fr}}
+</style>
+<section class="band" id="originals" data-k="originals">
+  <div class="og">
+    <div class="intro"><p class="eyebrow">4 Originals · Infrastructure</p><h2 class="title">Originals</h2><p>Four productions from the field — a migration, a monitoring platform, an automation framework and a security overhaul. Every number is from the real run.</p><small>SCROLL TO BROWSE →</small></div>
+    <div data-row>
+      <div class="track" tabindex="0" aria-label="Projects">
+        <article class="oc g1"><span class="ob"><img src="nuv.png" alt="">ORIGINAL</span>
+          <svg class="ill" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><path d="M52 118h96a26 26 0 0 0 0-52 38 38 0 0 0-72-10 28 28 0 0 0-24 62z"/><path d="M40 160h120" stroke-dasharray="3 7"/><circle cx="52" cy="160" r="6" fill="#fff"/><circle cx="100" cy="160" r="6" fill="#fff"/><circle cx="148" cy="160" r="6" fill="#fff"/><path d="M52 118v42M100 118v42M148 118v42" stroke-dasharray="3 6"/></svg>
+          <span class="gtag">AWS · Azure · GCP · Hybrid</span><h3>Multi-Cloud Migration</h3><p>Moved on-premise infrastructure to a hybrid cloud across AWS, Azure and GCP, placing each workload by cost and performance.</p>
+          <div class="ost"><div><b>30%</b><span>Cost saved</span></div><div><b>70+</b><span>Systems</span></div><div><b>6 mo</b><span>Delivery</span></div></div></article>
+        <article class="oc g2"><span class="ob"><img src="nuv.png" alt="">ORIGINAL</span>
+          <svg class="ill" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="20" y="40" width="160" height="110" rx="10"/><path d="M28 104h34l12-36 18 70 16-56 12 22h52"/><path d="M70 172h60M100 150v22"/></svg>
+          <span class="gtag">Grafana · Datadog · Alerting</span><h3>Enterprise Monitoring Platform</h3><p>A centralized monitoring solution with custom dashboards and real-time visibility across 500+ servers.</p>
+          <div class="ost"><div><b>−40%</b><span>MTTR</span></div><div><b>150+</b><span>Alerts</span></div><div><b>25</b><span>Dashboards</span></div></div></article>
+        <article class="oc g3"><span class="ob"><img src="nuv.png" alt="">ORIGINAL</span>
+          <svg class="ill" viewBox="0 0 200 200" fill="none" stroke="#fff" aria-hidden="true"><circle cx="92" cy="96" r="50" stroke-width="16" stroke-dasharray="13 10"/><circle cx="92" cy="96" r="34" stroke-width="3"/><circle cx="92" cy="96" r="12" stroke-width="3"/><circle cx="160" cy="156" r="24" stroke-width="10" stroke-dasharray="8 7"/><circle cx="160" cy="156" r="8" stroke-width="3"/></svg>
+          <span class="gtag">Ansible Tower · Config management</span><h3>Infrastructure Automation Framework</h3><p>Configuration management, deployment and routine maintenance automated across the entire estate.</p>
+          <div class="ost"><div><b>60%</b><span>Time saved</span></div><div><b>20+</b><span>Playbooks</span></div><div><b>−75%</b><span>Errors</span></div></div></article>
+        <article class="oc g4"><span class="ob"><img src="nuv.png" alt="">ORIGINAL</span>
+          <svg class="ill" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M100 18l66 24v52c0 44-28 76-66 90-38-14-66-46-66-90V42z"/><path d="M100 34l52 19v41c0 35-22 60-52 72-30-12-52-37-52-72V53z" opacity=".5"/><path d="M72 100l20 20 38-42" stroke-width="6"/></svg>
+          <span class="gtag">Patching · Access control · Audits</span><h3>Security &amp; Compliance Overhaul</h3><p>Automated patching, access controls, regular audits and compliance reporting to industry standards.</p>
+          <div class="ost"><div><b>−70%</b><span>Patch time</span></div><div><b>100%</b><span>Compliance</span></div><div><b>4/yr</b><span>Audits</span></div></div></article>
+        <a class="ocm" href="https://github.com/vamsinallajarla" target="_blank" rel="noopener"><b>More on GitHub ↗</b><span>github.com/vamsinallajarla</span></a>
       </div>
-      <p class="log-desc">Leading infrastructure strategy and operations for a SaaS platform, focusing on scalability, security, and cost optimization.</p>
-      <ul class="log-achievements">
-        <li>Administered <b>500+</b> Linux servers across multiple data centers with <b>99.9%</b> availability</li>
-        <li>Implemented comprehensive monitoring strategy using Grafana and Datadog with real-time alerting, reducing MTTR by <b>40%</b></li>
-        <li>Designed and deployed load balancing architecture ensuring <b>99.95%</b> application uptime</li>
-        <li>Led cost optimization through virtualization, containerization, and cloud migration — <b>30%</b> reduction in infrastructure spending</li>
-        <li>Owned infrastructure capacity planning: assessed needs, prepared cost assessments, and decommissioned unused servers to <b>optimize</b> resource allocation</li>
-        <li>Established security compliance framework with regular access &amp; network audits and automated patching</li>
-        <li>Developed and managed backup &amp; recovery procedures ensuring data integrity across production systems</li>
-        <li>Managed cloud migration projects across <b>AWS</b>, <b>Azure</b>, and <b>GCP</b> environments</li>
-        <li>Partnered with cross-functional teams and kept stakeholders informed on infrastructure status and improvements</li>
-      </ul>
-      <div class="log-tags mono"><span>aws</span><span>azure</span><span>gcp</span><span>monitoring</span><span>load-balancing</span><span>security</span></div>
-    </article>
-    <article class="log-entry reveal">
-      <div class="log-meta mono"><span class="log-time">previous</span><span class="log-level info">EXITED</span></div>
-      <div class="log-head">
-        <span class="log-logo"><img src="/kyndryl.png" alt="Kyndryl logo" loading="lazy"></span>
-        <h3>Linux Administrator</h3> · <h2 class="log-co">Kyndryl India</h2>
-      </div>
-      <p class="log-desc">Managed large-scale Linux infrastructure with 24/7 operations support, handling incident management and automation deployment.</p>
-      <ul class="log-achievements">
-        <li>Administered <b>200+</b> Linux servers across multiple data centers with <b>99.9%</b> availability</li>
-        <li>Owned incident &amp; change management with <b>24/7</b> NOC support, escalating validated incidents to L2 teams</li>
-        <li>Deployed Ansible playbooks via Ansible Tower for automated configuration management and updates</li>
-        <li>Produced daily health-check reports across server and storage estates; troubleshot high CPU/memory utilization from monitoring events</li>
-        <li>Managed storage with LVM, packages via RPM/YUM, and remote administration over SSH, SCP, and RSYNC</li>
-        <li>Administered users and groups with hardened permissions (ACLs, setuid/setgid, sticky bit) and password-less SSH between servers</li>
-        <li>Reduced manual intervention by <b>60%</b> through CRON and at-job task automation</li>
-        <li>Provided L1 support with average resolution time of <b>2 hours</b> for critical incidents</li>
-      </ul>
-      <div class="log-tags mono"><span>linux</span><span>ansible</span><span>ssh</span><span>automation</span><span>monitoring</span></div>
-    </article>
-    <article class="log-entry reveal">
-      <div class="log-meta mono"><span class="log-time">previous</span><span class="log-level info">EXITED</span></div>
-      <div class="log-head">
-        <span class="log-logo"><img src="/brandwidth.png" alt="Brandwidth Technologies logo" loading="lazy"></span>
-        <h3>System Administrator</h3> · <h2 class="log-co">Brandwidth Technologies</h2>
-      </div>
-      <p class="log-desc">Maintained critical systems infrastructure with focus on monitoring, security compliance, and backup strategies.</p>
-      <ul class="log-achievements">
-        <li>Established real-time alerting system reducing incident detection time by <b>50%</b></li>
-        <li>Set up and managed load balancers to keep applications reliable and <b>highly available</b></li>
-        <li>Planned and implemented regular update cycles with priority security patching</li>
-        <li>Implemented backup and disaster recovery procedures ensuring data integrity</li>
-        <li>Conducted audits covering <b>security</b>, <b>access control</b>, and <b>system performance</b></li>
-        <li>Collaborated with application, security, and DevOps teams for seamless integration of new systems</li>
-      </ul>
-      <div class="log-tags mono"><span>monitoring</span><span>security</span><span>backup</span><span>load-balancing</span></div>
-    </article>
-  </div>
-</section>
-
-<!-- ═══ PROJECTS ═══ -->
-<section class="section" id="projects">
-  <div class="section-head reveal">
-    <span class="section-tag mono">## projects — systemctl list-units --type=impact</span>
-    <h2>Infrastructure highlights</h2>
-  </div>
-  <div class="projects-grid">
-    <article class="proj-card reveal">
-      <div class="proj-top mono"><span class="status-led ok"></span>multicloud-migration.service</div>
-      <h3>Multi-Cloud Migration Strategy</h3>
-      <p>Led comprehensive migration of on-premise infrastructure to a hybrid cloud environment across AWS, Azure, and GCP, optimizing workload placement based on cost and performance.</p>
-      <div class="proj-stats mono"><span><b>30%</b> cost savings</span><span><b>70+</b> systems migrated</span><span><b>6 mo</b> delivery</span></div>
-    </article>
-    <article class="proj-card reveal">
-      <div class="proj-top mono"><span class="status-led ok"></span>observability.service</div>
-      <h3>Enterprise Monitoring Platform</h3>
-      <p>Designed and implemented a centralized monitoring solution using Grafana, Datadog, and custom dashboards providing real-time visibility across 500+ servers.</p>
-      <div class="proj-stats mono"><span><b>−40%</b> MTTR</span><span><b>150+</b> alerts</span><span><b>25</b> dashboards</span></div>
-    </article>
-    <article class="proj-card reveal">
-      <div class="proj-top mono"><span class="status-led ok"></span>automation-framework.service</div>
-      <h3>Infrastructure Automation Framework</h3>
-      <p>Developed a comprehensive automation framework using Ansible Tower for configuration management, deployment, and routine maintenance across the entire infrastructure.</p>
-      <div class="proj-stats mono"><span><b>60%</b> time saved</span><span><b>20+</b> playbooks</span><span><b>−75%</b> errors</span></div>
-    </article>
-    <article class="proj-card reveal">
-      <div class="proj-top mono"><span class="status-led ok"></span>security-compliance.service</div>
-      <h3>Security & Compliance Overhaul</h3>
-      <p>Implemented a comprehensive security framework including automated patching, access controls, regular audits, and compliance reporting for industry standards.</p>
-      <div class="proj-stats mono"><span><b>−70%</b> patch time</span><span><b>100%</b> compliance</span><span><b>4</b> audits/yr</span></div>
-    </article>
-  </div>
-</section>
-
-<!-- ═══ CERTIFICATIONS ═══ -->
-<section class="section" id="certs">
-  <div class="section-head reveal">
-    <span class="section-tag mono">## certs — ls -la /etc/credentials/</span>
-    <h2>Certifications</h2>
-  </div>
-  <div class="certs-list reveal mono">
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">aws-cloud-assessment.crt</span><span class="cert-issuer">Learntube.ai</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">comptia-cloud-plus.crt</span><span class="cert-issuer">Alison</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">linux-network-admin.crt</span><span class="cert-issuer">Alison</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">cyber-security.crt</span><span class="cert-issuer">Kyndryl</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">data-privacy.crt</span><span class="cert-issuer">Kyndryl</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">rhel-ansible-essentials.crt</span><span class="cert-issuer">Kyndryl</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">pgdca.crt</span><span class="cert-issuer">CyberWorld</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">aws-s3-basics.crt</span><span class="cert-issuer">Coursera</span><span class="cert-ok">✓ valid</span></div>
-    <div class="cert-row"><span class="cert-perm">-r--r--r--</span><span class="cert-name">aws-cloudfront-s3.crt</span><span class="cert-issuer">Coursera</span><span class="cert-ok">✓ valid</span></div>
-  </div>
-  <a class="btn btn-ghost mono certs-btn reveal" href="https://drive.google.com/drive/folders/1P_g812t-bQH0283CtgEqX8_psXee8gKN?usp=drive_link" target="_blank" rel="noopener"> $ View certifications</a>
-</section>
-
-<!-- ═══ CONTACT ═══ -->
-<section class="section" id="contact">
-  <div class="contact-card reveal">
-    <p class="mono contact-prompt"><span class="accent">vamsi@portfolio</span>:<span class="path">~</span>$ contact --me<span class="cursor"></span></p>
-    <h2>Let's build something extraordinary together</h2>
-    <p class="contact-sub">Open to new roles, infrastructure projects, and strategic collaborations. Based in Gachibowli, Hyderabad (IST, UTC+5:30) — I typically respond within 24 hours.</p>
-    <div class="contact-links">
-      <a class="btn btn-primary" href="mailto:upendra.nallajarla8055@gmail.com">upendra.nallajarla8055@gmail.com</a>
-      <a class="btn btn-ghost mono" href="tel:+919059703951">+91 90597 03951</a>
+      <div class="prog" aria-hidden="true"><i></i></div>
     </div>
-    <div class="contact-links contact-socials">
-      <a class="btn btn-ghost mono" href="https://www.linkedin.com/in/vamsinallajarla/" target="_blank" rel="noopener">linkedin</a>
-      <a class="btn btn-ghost mono" href="https://github.com/vamsinallajarla" target="_blank" rel="noopener">github</a>
-      <a class="btn btn-ghost mono" href="https://x.com/VNallajarla" target="_blank" rel="noopener">x</a>
-      <a class="btn btn-ghost mono" href="https://www.instagram.com/its_vamsin/" target="_blank" rel="noopener">instagram</a>
-      <a class="btn btn-ghost mono" href="https://www.facebook.com/vamsi.nallajarla.98" target="_blank" rel="noopener">facebook</a>
+  </div>
+</section>
+
+<!-- ═══ THE PILOT / ABOUT ═══ -->
+<style>
+.pilot{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:28px}
+.poster{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:radial-gradient(70% 55% at 50% 38%,#6a0d1a,#170a0d 70%),var(--bg)}
+.poster .racks{inset:6% 8% 30% 8%;transform:perspective(900px) rotateY(16deg);transform-origin:left center;opacity:.6}
+.poster .mark{position:absolute;left:50%;top:40%;z-index:2;width:46%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 22px #e5182b) drop-shadow(0 0 70px #e5182b99)}
+.poster::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(transparent 50%,#000000e6)}
+.poster .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:4}
+.poster .cap small{color:#ff5a68;font:700 10px/1 Inter;letter-spacing:.24em}.poster .cap b{display:block;margin-top:6px;font:400 clamp(28px,3vw,38px)/.95 var(--disp)}
+.poster .ep2{position:absolute;right:16px;top:16px;z-index:4;padding:4px 8px;border:1px solid #fff6;border-radius:4px;font:700 11px/1 Inter;letter-spacing:.1em}
+.quote{margin:0;font:400 clamp(26px,3vw,38px)/1.15 var(--serif);text-wrap:balance}
+.by{margin:12px 0 22px;color:var(--dim);font-size:14px}
+.about p{margin:0 0 14px;color:#c9c9d2}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin:24px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.facts dt{color:var(--dim);font:700 10px/1 Inter;letter-spacing:.2em;text-transform:uppercase}
+.facts dd{margin:6px 0 0;font-weight:600}.facts dd span{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.ints{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.ints span{padding:7px 13px;border:1px solid var(--line);border-radius:99px;color:#cfcfd6;font-size:13px}
+.poster.ph{aspect-ratio:3/4;box-shadow:0 30px 70px #000c}
+.poster.ph .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.poster.ph:hover .photo{transform:scale(1.04)}
+.poster.ph::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,#0d0d1259,transparent 22%),radial-gradient(120% 90% at 50% 40%,transparent 62%,#0d0d1266)}
+.poster.ph .ep2{background:#0009;backdrop-filter:blur(4px)}
+.pilot{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+@media(max-width:860px){.pilot{grid-template-columns:1fr}.poster{max-width:460px}}
+</style>
+<section class="band" id="pilot" data-k="pilot">
+  <p class="eyebrow">The pilot</p>
+  <h2 class="title">About Me</h2>
+  <div class="pilot">
+    <div class="poster ph" id="poster"><img class="photo" src="vamsi-photo.webp" alt="Upendra Vamsi Nallajarla walking along a tree-lined path" width="1050" height="1400" loading="lazy"><span class="ep2">S01 · E01</span><div class="cap"><small>STARRING</small><b>Upendra Vamsi Nallajarla</b></div></div>
+    <div class="about">
+      <p class="quote">“I'm an Infrastructure Lead with a passion for building robust, scalable systems that drive business success.”</p>
+      <p class="by">— Upendra Vamsi Nallajarla</p>
+      <p>Over the past 7 years I've specialized in designing and maintaining high-availability infrastructure across Linux and Windows environments, cloud platforms and virtualized systems.</p>
+      <p>What drives me is optimizing complex systems and building automation that transforms operational efficiency. I believe in proactive infrastructure management — monitoring, security and performance aren't afterthoughts; they're foundational principles.</p>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>Infrastructure Lead<span>Vividminds Technologies</span></dd></div>
+        <div><dt>Fleet</dt><dd>500+ servers<span>99.95% uptime</span></dd></div>
+        <div><dt>Platforms</dt><dd>Linux · Windows Server<span>AWS · Azure · GCP</span></dd></div>
+        <div><dt>Shells</dt><dd>bash · PowerShell<span>Ansible for the rest</span></dd></div>
+        <div><dt>Based in</dt><dd>Gachibowli, Hyderabad<span>IST, UTC+5:30</span></dd></div>
+        <div><dt>Status</dt><dd style="color:var(--ok)">● Available<span>New roles &amp; collaborations</span></dd></div>
+      </dl>
+      <div class="ints"><span>Cloud-native architecture</span><span>Infrastructure as code</span><span>Cost optimization</span><span>Leading cross-functional teams</span></div>
     </div>
+  </div>
+</section>
+
+<!-- ═══ MY JOURNEY ═══ -->
+<style>
+.tabs{display:flex;gap:8px;margin:26px 0 22px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.tab{flex:none;min-height:50px;padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:transparent;color:#9a9aa8;text-align:left;cursor:pointer}
+.tab small{display:block;font:700 10px/1.3 Inter;letter-spacing:.18em}.tab span{font-size:14px;font-weight:600}
+.tab:hover{color:#fff}.tab[aria-selected=true]{background:#fff;border-color:#fff;color:#0b0b0f}
+.ssn[hidden]{display:none}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.sh .sn{font:400 clamp(64px,8vw,104px)/.8 var(--disp);color:transparent;-webkit-text-stroke:2px #4a4a57}
+.sh h3{margin:0;font:400 clamp(36px,4.4vw,56px)/.9 var(--disp)}
+.sh .mt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:8px;color:var(--mute);font-size:14px}
+.lg{display:inline-flex;align-items:center;height:32px;padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:#ffffff0d}.lg img{height:20px;width:auto;max-width:none}
+.st{padding:3px 8px;border-radius:4px;font:700 11px/1 Inter;letter-spacing:.1em}.st.run{background:#3fd17a26;color:var(--ok)}.st.ex{background:#ffffff14;color:#cfcfd6}.st.dev{background:#e5182b26;color:#ff5a68}
+.ssn>p{max-width:70ch;margin:14px 0 0;color:#c9c9d2}
+.epi{flex:0 0 clamp(250px,24vw,300px);scroll-snap-align:start}
+.epi .th{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;box-shadow:0 0 0 1px #ffffff14;transition:transform .3s}
+.epi:hover .th{transform:scale(1.04)}
+.epi .th i{position:absolute;right:6px;bottom:-14px;color:#ffffff1f;font:400 110px/1 var(--disp);font-style:normal}
+.epi .th small{position:absolute;left:12px;top:12px;color:#ffffffb3;font:700 10px/1 Inter;letter-spacing:.18em}
+.epi .th b{position:absolute;left:12px;right:60px;bottom:12px;font:400 27px/.95 var(--disp);letter-spacing:.02em}
+.epi p{margin:10px 2px 0;color:var(--mute);font-size:14px;line-height:1.5}
+</style>
+<section class="band" id="journey" data-k="journey">
+  <div class="hd"><div><p class="eyebrow">3 Seasons + 1 in development</p><h2 class="title">My Journey</h2></div><p class="note">Every stage of the career, told as a season. Pick one to see its episodes.</p></div>
+  <div class="tabs" role="tablist" aria-label="Seasons">
+    <button class="tab" role="tab" id="t-s1" aria-controls="s1" aria-selected="false" tabindex="-1" type="button"><small>SEASON 01</small><span>System Administrator</span></button>
+    <button class="tab" role="tab" id="t-s2" aria-controls="s2" aria-selected="false" tabindex="-1" type="button"><small>SEASON 02</small><span>Linux Administrator</span></button>
+    <button class="tab" role="tab" id="t-s3" aria-controls="s3" aria-selected="true" type="button"><small>SEASON 03</small><span>Infrastructure Lead</span></button>
+    <button class="tab" role="tab" id="t-s4" aria-controls="s4" aria-selected="false" tabindex="-1" type="button"><small>SEASON 04</small><span>What's Next</span></button>
+  </div>
+
+  <div class="ssn" id="s1" role="tabpanel" aria-labelledby="t-s1" hidden>
+    <div class="sh"><span class="sn">S01</span><div><h3>System Administrator</h3><div class="mt"><span class="lg"><img src="brandwidth.png" alt="Brandwidth Technologies logo"></span>Brandwidth Technologies<span class="st ex">COMPLETED</span>6 episodes</div></div></div>
+    <p>Maintained critical systems infrastructure with a focus on monitoring, security compliance and backup strategies.</p>
+    <div data-row><div class="track" tabindex="0" aria-label="Season 1 episodes">
+      <article class="epi"><div class="th g3"><small>S01 · E01</small><b>First Alert</b><i>01</i></div><p>Built a real-time alerting system that cut incident detection time by 50%.</p></article>
+      <article class="epi"><div class="th g2"><small>S01 · E02</small><b>Load Bearing</b><i>02</i></div><p>Set up and managed load balancers to keep applications reliable and highly available.</p></article>
+      <article class="epi"><div class="th g1"><small>S01 · E03</small><b>Patch Day</b><i>03</i></div><p>Planned regular update cycles with priority security patching.</p></article>
+      <article class="epi"><div class="th g4"><small>S01 · E04</small><b>Disaster Ready</b><i>04</i></div><p>Implemented backup and disaster recovery procedures that kept data intact.</p></article>
+      <article class="epi"><div class="th g6"><small>S01 · E05</small><b>The Audit</b><i>05</i></div><p>Ran audits covering security, access control and system performance.</p></article>
+      <article class="epi"><div class="th g7"><small>S01 · E06</small><b>Crossover</b><i>06</i></div><p>Worked with application, security and DevOps teams to integrate new systems seamlessly.</p></article>
+    </div></div>
+  </div>
+
+  <div class="ssn" id="s2" role="tabpanel" aria-labelledby="t-s2" hidden>
+    <div class="sh"><span class="sn">S02</span><div><h3>Linux Administrator</h3><div class="mt"><span class="lg"><img src="kyndryl.png" alt="Kyndryl logo"></span>Kyndryl India<span class="st ex">COMPLETED</span>8 episodes</div></div></div>
+    <p>Managed large-scale Linux infrastructure with 24/7 operations support, handling incident management and automation deployment.</p>
+    <div data-row><div class="track" tabindex="0" aria-label="Season 2 episodes">
+      <article class="epi"><div class="th g1"><small>S02 · E01</small><b>200 Servers</b><i>01</i></div><p>Administered 200+ Linux servers across multiple data centers at 99.9% availability.</p></article>
+      <article class="epi"><div class="th g5"><small>S02 · E02</small><b>Night Shift</b><i>02</i></div><p>Owned incident and change management with 24/7 NOC support, escalating validated incidents to L2.</p></article>
+      <article class="epi"><div class="th g3"><small>S02 · E03</small><b>Tower Control</b><i>03</i></div><p>Deployed Ansible playbooks through Ansible Tower for automated configuration and updates.</p></article>
+      <article class="epi"><div class="th g6"><small>S02 · E04</small><b>Daily Rounds</b><i>04</i></div><p>Produced daily health checks across servers and storage; chased down high CPU and memory events.</p></article>
+      <article class="epi"><div class="th g2"><small>S02 · E05</small><b>The Toolkit</b><i>05</i></div><p>Storage with LVM, packages via RPM/YUM, remote admin over SSH, SCP and RSYNC.</p></article>
+      <article class="epi"><div class="th g4"><small>S02 · E06</small><b>Permission Granted</b><i>06</i></div><p>Hardened users and groups with ACLs, setuid/setgid and sticky bits; password-less SSH between servers.</p></article>
+      <article class="epi"><div class="th g8"><small>S02 · E07</small><b>Autopilot</b><i>07</i></div><p>Cut manual intervention by 60% with CRON and at-job task automation.</p></article>
+      <article class="epi"><div class="th g7"><small>S02 · E08</small><b>Two-Hour Fix</b><i>08</i></div><p>L1 support with an average 2-hour resolution time for critical incidents.</p></article>
+    </div></div>
+  </div>
+
+  <div class="ssn" id="s3" role="tabpanel" aria-labelledby="t-s3">
+    <div class="sh"><span class="sn">S03</span><div><h3>Infrastructure Lead</h3><div class="mt"><span class="lg"><img src="vividminds.png" alt="Vividminds Technologies logo"></span>Vividminds Technologies<span class="st run">NOW STREAMING</span>9 episodes</div></div></div>
+    <p>Leading infrastructure strategy and operations for a SaaS platform, focused on scalability, security and cost optimization.</p>
+    <div data-row><div class="track" tabindex="0" aria-label="Season 3 episodes">
+      <article class="epi"><div class="th g3"><small>S03 · E01</small><b>The Fleet</b><i>01</i></div><p>Administered 500+ Linux servers across multiple data centers at 99.9% availability.</p></article>
+      <article class="epi"><div class="th g2"><small>S03 · E02</small><b>Eyes Everywhere</b><i>02</i></div><p>Grafana and Datadog monitoring with real-time alerting cut MTTR by 40%.</p></article>
+      <article class="epi"><div class="th g1"><small>S03 · E03</small><b>Balance of Power</b><i>03</i></div><p>Designed and deployed the load-balancing architecture behind 99.95% application uptime.</p></article>
+      <article class="epi"><div class="th g4"><small>S03 · E04</small><b>The 30% Cut</b><i>04</i></div><p>Virtualization, containerization and cloud migration reduced infrastructure spending by 30%.</p></article>
+      <article class="epi"><div class="th g6"><small>S03 · E05</small><b>Capacity Planning</b><i>05</i></div><p>Assessed needs, prepared cost assessments and decommissioned unused servers to optimize resources.</p></article>
+      <article class="epi"><div class="th g5"><small>S03 · E06</small><b>Lockdown</b><i>06</i></div><p>Built a security compliance framework with access and network audits and automated patching.</p></article>
+      <article class="epi"><div class="th g8"><small>S03 · E07</small><b>The Backup Plan</b><i>07</i></div><p>Developed backup and recovery procedures that protect data integrity across production.</p></article>
+      <article class="epi"><div class="th g7"><small>S03 · E08</small><b>Three Clouds</b><i>08</i></div><p>Managed cloud migration projects across AWS, Azure and GCP environments.</p></article>
+      <article class="epi"><div class="th g3"><small>S03 · E09</small><b>The Ensemble</b><i>09</i></div><p>Partnered with cross-functional teams and kept stakeholders informed on status and improvements.</p></article>
+    </div></div>
+  </div>
+
+  <div class="ssn" id="s4" role="tabpanel" aria-labelledby="t-s4" hidden>
+    <div class="sh"><span class="sn">S04</span><div><h3>What's Next</h3><div class="mt"><span class="st dev">IN DEVELOPMENT</span>Casting now — open to new roles</div></div></div>
+    <p>Currently focused on cloud-native architectures, infrastructure-as-code practices and cost optimization strategies that deliver measurable business value.</p>
+    <div data-row><div class="track" tabindex="0" aria-label="Season 4 episodes">
+      <article class="epi"><div class="th g1"><small>S04 · E01</small><b>Cloud Native</b><i>01</i></div><p>Architectures built for the cloud from day one.</p></article>
+      <article class="epi"><div class="th g3"><small>S04 · E02</small><b>Everything as Code</b><i>02</i></div><p>Infrastructure defined, reviewed and shipped like software.</p></article>
+      <article class="epi"><div class="th g4"><small>S04 · E03</small><b>Spend Smarter</b><i>03</i></div><p>Cost optimization with measurable business value.</p></article>
+      <a class="epi" href="#next" style="text-decoration:none"><div class="th g8"><small>S04 · E04</small><b>Your Team?</b><i>04</i></div><p>The next episode could be with you — let's talk.</p></a>
+    </div></div>
+  </div>
+</section>
+
+<!-- ═══ TOP PICKS ═══ -->
+<style>
+.pk{flex:0 0 auto;display:flex;align-items:flex-end;scroll-snap-align:start;text-decoration:none}
+.pk .n{position:relative;z-index:0;margin-right:-26px;font:400 clamp(160px,17vw,240px)/.78 var(--disp);color:var(--bg);-webkit-text-stroke:3px #575764}
+.pk .pp{position:relative;z-index:1;width:156px;aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:space-between;padding:12px;border-radius:7px;box-shadow:-10px 0 24px #000c,0 0 0 1px #ffffff17;transition:transform .3s}
+.pk:hover .pp{transform:translateY(-6px)}
+.pp small{color:#ffffffc7;font:700 9px/1.3 Inter;letter-spacing:.18em;text-transform:uppercase}
+.pp b{font:400 28px/.92 var(--disp)}.pp span{display:block;margin-top:6px;color:#ffffffbf;font-size:11px;line-height:1.35}
+</style>
+<section class="band" id="picks" data-k="picks">
+  <div class="hd"><div><p class="eyebrow">Top 5 in infrastructure today</p><h2 class="title">Vamsi's Top Picks</h2></div></div>
+  <div data-row>
+    <div class="track" tabindex="0" aria-label="Top picks">
+      <a class="pk" href="#genres"><span class="n">1</span><span class="pp g3"><small>Primary automation</small><span><b>Ansible</b><span>90% match · 20+ playbooks</span></span></span></a>
+      <a class="pk" href="#originals"><span class="n">2</span><span class="pp g1"><small>The big original</small><span><b>Multi-Cloud Migration</b><span>70+ systems · 30% saved</span></span></span></a>
+      <a class="pk" href="#genres"><span class="n">3</span><span class="pp g2"><small>Home OS</small><span><b>Ubuntu / Debian</b><span>95% match</span></span></span></a>
+      <a class="pk" href="#originals"><span class="n">4</span><span class="pp g6"><small>Most watched</small><span><b>Grafana</b><span>25 dashboards · −40% MTTR</span></span></span></a>
+      <a class="pk" href="#moments"><span class="n">5</span><span class="pp g4"><small>Fan favourite</small><span><b>Load Balancing</b><span>99.95% uptime</span></span></span></a>
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Scroll left">‹</button><button type="button" data-dir="1" aria-label="Scroll right">›</button></div>
   </div>
 </section>
 
 </main>
 
-<!-- ═══ tmux status bar (signature) ═══ -->
-<footer class="statusbar mono" aria-hidden="true">
-  <span class="sb-left"><span class="sb-chip">0:portfolio*</span></span>
-  <span class="sb-mid" id="sbSection">§ hero</span>
-  <span class="sb-right"><span id="sbClock">--:--:--</span> · uptime <span id="sbUptime">0s</span></span>
-</footer>
+<!-- ═══ TO BE CONTINUED ═══ -->
+<style>
+.next{margin-top:clamp(40px,6vw,90px);padding:clamp(70px,10vw,140px) max(4vw,16px) 40px;text-align:center;background:radial-gradient(55% 45% at 50% 30%,#e5182b38,transparent 70%)}
+.next .eyebrow{justify-content:center}
+.next h2{margin:0;font:400 clamp(66px,12vw,176px)/.85 var(--disp);text-shadow:0 0 40px #e5182b66,0 6px 0 #0009}
+.next .nm{margin:18px 0 2px;font:400 28px/1 var(--disp);letter-spacing:.14em}
+.next .rl{margin:0;color:var(--red);font:700 12px/1 Inter;letter-spacing:.3em}
+.next .lede{margin:24px auto 26px;max-width:56ch;color:var(--mute)}
+.next .cta{justify-content:center}
+.reach{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-top:18px;color:#cfcfd6;font-size:14px}.reach a{text-decoration:none}.reach a:hover{color:#fff}
+.soc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.soc a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:99px;color:#cfcfd6;font-size:14px;text-decoration:none}.soc a:hover{border-color:#fff;color:#fff}
+.credits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:860px;margin:64px auto 0;padding-top:28px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.credits small{display:block;margin-bottom:6px;color:var(--dim);font:700 10px/1 Inter;letter-spacing:.22em;text-transform:uppercase}
+.foot{margin-top:36px;color:var(--dim);font-size:12px}
+@media(max-width:640px){.credits{grid-template-columns:1fr}}
+</style>
+<section class="next" id="next">
+  <p class="eyebrow">The next episode</p>
+  <h2>To Be Continued…</h2>
+  <p class="nm">UPENDRA VAMSI NALLAJARLA</p>
+  <p class="rl">INFRASTRUCTURE LEAD</p>
+  <p class="lede">Open to new roles, infrastructure projects and strategic collaborations. Based in Gachibowli, Hyderabad (IST, UTC+5:30) — I typically respond within 24 hours.</p>
+  <div class="cta"><a class="btn r" href="mailto:upendra.nallajarla8055@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Let's build something</a><a class="btn g" href="https://www.linkedin.com/in/vamsinallajarla/" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+  <div class="reach"><a href="mailto:upendra.nallajarla8055@gmail.com">upendra.nallajarla8055@gmail.com</a><a href="tel:+919059703951">+91 90597 03951</a></div>
+  <div class="soc"><a href="https://www.linkedin.com/in/vamsinallajarla/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/vamsinallajarla" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/VNallajarla" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/its_vamsin/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/vamsi.nallajarla.98" target="_blank" rel="noopener">Facebook</a></div>
+  <div class="credits">
+    <div><small>Created &amp; directed by</small>Upendra Vamsi Nallajarla</div>
+    <div><small>Starring</small>Linux · Windows Server · AWS · Azure · GCP</div>
+    <div><small>Special thanks</small>Ansible · Grafana · Prometheus · Datadog</div>
+  </div>
+  <p class="foot">© 2026 Upendra Vamsi Nallajarla · Every number on this page comes from the real job.</p>
+</section>
 
-<script src="script.js"></script>
+<!-- ═══ DOCUMENT VIEWER (pop-up) ═══ -->
+<style>
+.viewer{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:clamp(10px,3vw,40px);background:#05050ad1;backdrop-filter:blur(6px);animation:fade .25s both}
+.viewer[hidden]{display:none}
+.vbox{display:flex;flex-direction:column;width:min(1000px,100%);height:min(88vh,1100px);overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--bg2);box-shadow:0 40px 100px #000;animation:pop .3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
+.vhead{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 20px;border-bottom:1px solid var(--line)}
+.vhead>div{flex:1}
+.vhead small{color:#ff5a68;font:700 10px/1.3 Inter;letter-spacing:.18em;text-transform:uppercase}
+.vhead h3{margin:4px 0 0;overflow:hidden;font:600 17px/1.3 Inter;text-overflow:ellipsis;white-space:nowrap}
+.vopen{flex:none;padding:12px 10px;color:#cfcfd6;font-size:13px;text-decoration:none}.vopen:hover{color:#fff}
+.vclose{flex:none;width:44px;height:44px;border:1px solid #3a3a46;border-radius:50%;background:transparent;font-size:18px;line-height:1;cursor:pointer}
+.vclose:hover{background:#fff;color:#000}
+.vbody{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:14px;padding:16px;overflow:auto;background:#24242c}
+.vbody iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.vbody img,.vbody canvas{display:block;max-width:100%;height:auto;background:#fff;box-shadow:0 10px 30px #0009}
+.vbody>:first-child{margin-top:auto}.vbody>:last-child{margin-bottom:auto}
+.vmsg{margin:auto;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:600px){.vbox{height:90vh}.vhead{padding-left:16px}.vhead h3{font-size:15px}.vopen span{display:none}}
+</style>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle" hidden>
+  <div class="vbox">
+    <div class="vhead">
+      <div><small id="vKicker"></small><h3 id="vTitle"></h3></div>
+      <a class="vopen" id="vOpen" href="#" target="_blank" rel="noopener"><span>Open in new tab </span>↗</a>
+      <button class="vclose" id="vClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="vbody" id="vBody"></div>
+  </div>
+</div>
+
+<script>
+{
+  /* Optional: put a photo file name here (e.g. 'vamsi.jpg') to show it in the hero too. */
+  const PHOTO = '';
+
+  const ORDER = {
+    vamsi:    ['story','moments','credentials','genres','originals','pilot','journey','picks'],
+    recruiter:['story','journey','credentials','moments','pilot','genres','originals','picks'],
+    engineer: ['originals','genres','picks','journey','moments','credentials','story','pilot'],
+    manager:  ['moments','originals','journey','story','pilot','credentials','genres','picks']
+  };
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const main = $('#main'), cont = $('#cont'), intro = $('#intro'), who = $('#who'), nav = $('#nav');
+  const store = {
+    get(k){ try { return window.sessionStorage.getItem(k); } catch(e){ return null; } },
+    set(k,v){ try { window.sessionStorage.setItem(k,v); } catch(e){} }
+  };
+
+  /* server racks key art */
+  $$('[data-racks]').forEach(box => {
+    const n = +box.dataset.racks, cols = ['', '', '', 'a', 'r'];
+    let html = '';
+    for (let r = 0; r < n; r++) {
+      html += '<div class="rack">';
+      for (let u = 0; u < 15; u++) {
+        let leds = '';
+        const k = 2 + Math.floor(Math.random() * 4);
+        for (let l = 0; l < k; l++) {
+          const c = cols[Math.floor(Math.random() * cols.length)];
+          leds += `<i class="${c}" style="--t:${(0.6 + Math.random() * 2.4).toFixed(2)}s;--d:${(-Math.random() * 3).toFixed(2)}s"></i>`;
+        }
+        html += `<div class="u">${leds}<b></b></div>`;
+      }
+      html += '</div>';
+    }
+    box.innerHTML = html;
+  });
+
+  /* optional photo */
+  if (PHOTO) {
+    [['#art','Upendra Vamsi Nallajarla']].forEach(([sel, alt]) => {
+      const host = $(sel), img = document.createElement('img');
+      img.className = 'photo'; img.src = PHOTO; img.alt = alt;
+      host.appendChild(img); host.classList.add('has-photo');
+    });
+  }
+
+  /* profiles */
+  function applyProfile(p){
+    if (!ORDER[p]) p = 'vamsi';
+    document.body.dataset.profile = p;
+    ORDER[p].forEach(k => {
+      const s = main.querySelector(`[data-k="${k}"]`); if (s) main.appendChild(s);
+      const c = cont.querySelector(`[data-k="${k}"]`); if (c) cont.appendChild(c);
+    });
+    const nx = cont.querySelector('[data-k="next"]'); if (nx) cont.appendChild(nx);
+    $$('.ep small', cont).forEach((s, i) => { s.textContent = 'EPISODE ' + String(i + 1).padStart(2, '0'); });
+    const src = $(`.pf[data-p="${p}"] .av`);
+    $('#meAv').className = src.className; $('#meAv').innerHTML = src.innerHTML;
+    cont.scrollLeft = 0;
+    store.set('profile', p);
+  }
+  function showWho(){ who.hidden = false; document.body.classList.add('lock'); setTimeout(() => $('.pf', who).focus({preventScroll:true}), 50); }
+  function hideWho(){ who.hidden = true; document.body.classList.remove('lock'); }
+  $$('.pf', who).forEach(b => b.addEventListener('click', () => { applyProfile(b.dataset.p); hideWho(); window.scrollTo({top:0}); }));
+  $('#me').addEventListener('click', showWho);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !who.hidden && document.body.dataset.profile) hideWho();
+    if (!intro.hidden && (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); endIntro(); }
+  });
+
+  /* intro */
+  let introTimer = 0, afterIntro = null;
+  function playIntro(then){
+    afterIntro = then || null;
+    intro.hidden = false; intro.classList.remove('run'); void intro.offsetWidth; intro.classList.add('run');
+    document.body.classList.add('lock');
+    clearTimeout(introTimer); introTimer = setTimeout(endIntro, 3300);
+  }
+  function endIntro(){
+    clearTimeout(introTimer); intro.hidden = true; document.body.classList.remove('lock');
+    const f = afterIntro; afterIntro = null; if (f) f();
+  }
+  intro.addEventListener('click', endIntro);
+  $('#playIntro').addEventListener('click', () => playIntro(null));
+
+  const saved = store.get('profile');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (location.hash.length > 1 || saved) { intro.hidden = true; applyProfile(saved || 'vamsi'); }
+  else if (reduce) { intro.hidden = true; applyProfile('vamsi'); showWho(); }
+  else { applyProfile('vamsi'); playIntro(showWho); }
+
+  /* rows: arrows, keys, progress */
+  $$('[data-row]').forEach(w => {
+    const t = $('.track', w); if (!t) return;
+    const go = d => t.scrollBy({left: d * t.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth'});
+    $$('[data-dir]', w).forEach(b => b.addEventListener('click', () => go(+b.dataset.dir)));
+    t.addEventListener('keydown', e => {
+      if (e.target !== t) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    const bar = $('.prog i', w);
+    if (bar) {
+      const up = () => { const m = t.scrollWidth - t.clientWidth; bar.style.width = (m > 0 ? Math.max(8, t.scrollLeft / m * 100) : 100) + '%'; };
+      t.addEventListener('scroll', up, {passive:true}); window.addEventListener('resize', up); up();
+    }
+  });
+
+  /* tabs: genres + seasons */
+  $$('[role=tablist]').forEach(list => {
+    const tabs = $$('[role=tab]', list);
+    const select = tb => tabs.forEach(x => {
+      const on = x === tb;
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+    tabs.forEach((tb, i) => {
+      tb.addEventListener('click', () => select(tb));
+      tb.addEventListener('keydown', e => {
+        const d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+        if (!d) return; e.preventDefault();
+        const nx = tabs[(i + d + tabs.length) % tabs.length]; select(nx); nx.focus();
+      });
+    });
+  });
+
+  /* certificate filter */
+  const certs = $$('#certs .cert');
+  $$('#chips .chip').forEach(ch => ch.addEventListener('click', () => {
+    $$('#chips .chip').forEach(x => x.setAttribute('aria-pressed', x === ch));
+    const f = ch.dataset.f; let n = 0;
+    certs.forEach(c => { const show = f === 'all' || c.dataset.i === f; c.hidden = !show; if (show) n++; });
+    $('#ccount').textContent = n + (n === 1 ? ' credential' : ' credentials');
+    $('#certs').scrollLeft = 0;
+  }));
+
+  /* nav: solid on scroll + active link */
+  const onScroll = () => nav.classList.toggle('solid', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const links = $$('.links a');
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+    });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  ['home','story','moments','credentials','genres','originals','pilot','journey','picks','next'].forEach(id => { const el = document.getElementById(id); if (el) spy.observe(el); });
+  /* document viewer: certificates and resume open in a pop-up */
+  const viewer = $('#viewer'), vBody = $('#vBody'), vClose = $('#vClose'), vOpen = $('#vOpen');
+  const PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+  let lastFocus = null, pdfLib = null, viewToken = 0;
+  function loadPdfJs(){
+    if (!pdfLib) pdfLib = new Promise((res, rej) => {
+      const sc = document.createElement('script');
+      sc.src = PDFJS + 'pdf.min.js';
+      sc.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.js'; res(window.pdfjsLib); };
+      sc.onerror = () => { pdfLib = null; rej(new Error('pdf.js did not load')); };
+      document.head.appendChild(sc);
+    });
+    return pdfLib;
+  }
+  function vMsg(text){ const m = document.createElement('p'); m.className = 'vmsg'; m.textContent = text; vBody.replaceChildren(m); }
+  async function openViewer(url, kicker, title, embed){
+    const my = ++viewToken;
+    lastFocus = document.activeElement;
+    $('#vKicker').textContent = kicker; $('#vTitle').textContent = title; vOpen.href = url;
+    vBody.replaceChildren(); viewer.hidden = false; document.body.classList.add('lock'); vClose.focus();
+    if (embed || navigator.pdfViewerEnabled && /\.pdf$/i.test(url)) {
+      const f = document.createElement('iframe');
+      f.src = embed || url + '#toolbar=0&navpanes=0&view=FitH'; f.title = title;
+      vBody.appendChild(f); return;
+    }
+    if (!/\.pdf$/i.test(url)) { const im = new Image(); im.src = url; im.alt = title; vBody.appendChild(im); return; }
+    vMsg('Loading…');
+    try {
+      const lib = await loadPdfJs();
+      const doc = await lib.getDocument(url).promise;
+      if (my !== viewToken) return;
+      vBody.replaceChildren();
+      const w = Math.max(200, vBody.clientWidth - 32), dpr = Math.min(window.devicePixelRatio || 1, 2);
+      for (let i = 1; i <= doc.numPages; i++) {
+        const page = await doc.getPage(i);
+        if (my !== viewToken) return;
+        const vp = page.getViewport({scale: w / page.getViewport({scale:1}).width * dpr});
+        const c = document.createElement('canvas');
+        c.width = Math.floor(vp.width); c.height = Math.floor(vp.height); c.style.width = Math.floor(vp.width / dpr) + 'px';
+        c.setAttribute('role', 'img'); c.setAttribute('aria-label', title + ', page ' + i);
+        vBody.appendChild(c);
+        await page.render({canvasContext: c.getContext('2d'), viewport: vp}).promise;
+      }
+    } catch (err) {
+      if (my === viewToken) vMsg('This file could not be shown here. Use the ↗ button to open it in a new tab.');
+    }
+  }
+  function closeViewer(){
+    if (viewer.hidden) return;
+    viewToken++; viewer.hidden = true; vBody.replaceChildren(); document.body.classList.remove('lock');
+    if (lastFocus) lastFocus.focus({preventScroll:true});
+  }
+  vClose.addEventListener('click', closeViewer);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !viewer.hidden) closeViewer(); });
+  viewer.addEventListener('click', e => { if (e.target === viewer) closeViewer(); });
+  viewer.addEventListener('keydown', e => {
+    if (e.key === 'Tab') { const first = vOpen, last = vClose;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+  });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-view]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    openViewer(a.getAttribute('href'), a.dataset.kicker || '', a.dataset.title || a.textContent.trim(), a.dataset.embed || '');
+  });
+}
+</script>
 </body>
 </html>
