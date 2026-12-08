@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vamsi — The Series</title>
+<title>Vamsi Nallajarla — The Infra Series</title>
 <meta name="description" content="Upendra Vamsi Nallajarla — Infrastructure Lead with 7 years running Linux and Windows server fleets across AWS, Azure and GCP. 500+ servers, 99.95% uptime, 30% cost reduction.">
-<meta property="og:title" content="Vamsi — The Series">
+<meta property="og:title" content="Vamsi Nallajarla — The Infra Series">
 <meta property="og:description" content="Infrastructure Lead · 500+ servers · 99.95% uptime · AWS, Azure, GCP">
 <meta property="og:image" content="nuv.png">
 <meta name="theme-color" content="#0d0d12">
@@ -58,15 +58,17 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
 #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000;overflow:hidden;cursor:pointer}
 #intro[hidden]{display:none}
 #intro.run{animation:gone 0s 3.4s forwards}
-#intro .in{text-align:center}
+#intro .in{padding:0 16px;text-align:center}
 #intro.run .in{animation:zoom 3.3s cubic-bezier(.7,0,.25,1) forwards}
 #intro img{width:76px;margin:0 auto 14px;opacity:0;filter:drop-shadow(0 0 18px #e5182bcc)}
 #intro.run img{animation:fade .6s .1s forwards}
-#intro h1{margin:0;font:400 clamp(110px,24vw,300px)/.82 var(--disp);color:#fff;text-shadow:0 0 40px #e5182b99,0 0 140px #e5182b66}
+#intro h1{margin:0;font:400 clamp(48px,9vw,150px)/.92 var(--disp);letter-spacing:.02em;text-wrap:balance;color:#fff;text-shadow:0 0 40px #e5182b99,0 0 140px #e5182b66}
 #intro .ch{display:inline-block;opacity:0;transform:translateY(40px) scale(1.25)}
 #intro.run .ch{animation:chIn .8s cubic-bezier(.2,.8,.2,1) var(--d) forwards}
 #intro p{margin:16px 0 0;color:var(--red);font:700 13px/1 Inter,sans-serif;letter-spacing:.6em;opacity:0}
-#intro.run p{animation:fade .7s 1.3s forwards}
+#intro.run p{animation:fade .7s 1.5s forwards}
+#intro .w{display:inline-block;white-space:nowrap}
+@media(max-width:600px){#intro p{font-size:11px;letter-spacing:.32em}}
 #intro .skip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 16px;border:1px solid #444;border-radius:6px;background:#0008;color:#bbb;font-size:13px;cursor:pointer}
 @keyframes zoom{0%{transform:scale(.94)}72%{transform:scale(1.06);opacity:1}100%{transform:scale(2.8);opacity:0}}
 @keyframes chIn{to{opacity:1;transform:none}}
@@ -76,7 +78,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
 <div id="intro" class="run" role="dialog" aria-label="Intro">
   <div class="in">
     <img src="nuv.png" alt="">
-    <h1 aria-label="Vamsi"><span class="ch" style="--d:.35s">V</span><span class="ch" style="--d:.45s">A</span><span class="ch" style="--d:.55s">M</span><span class="ch" style="--d:.65s">S</span><span class="ch" style="--d:.75s">I</span></h1>
+    <h1 aria-label="Upendra Vamsi Nallajarla"><span class="w"><span class="ch" style="--d:0.30s">U</span><span class="ch" style="--d:0.34s">P</span><span class="ch" style="--d:0.39s">E</span><span class="ch" style="--d:0.43s">N</span><span class="ch" style="--d:0.48s">D</span><span class="ch" style="--d:0.52s">R</span><span class="ch" style="--d:0.57s">A</span></span> <span class="w"><span class="ch" style="--d:0.61s">V</span><span class="ch" style="--d:0.66s">A</span><span class="ch" style="--d:0.70s">M</span><span class="ch" style="--d:0.75s">S</span><span class="ch" style="--d:0.79s">I</span></span> <span class="w"><span class="ch" style="--d:0.84s">N</span><span class="ch" style="--d:0.89s">A</span><span class="ch" style="--d:0.93s">L</span><span class="ch" style="--d:0.97s">L</span><span class="ch" style="--d:1.02s">A</span><span class="ch" style="--d:1.06s">J</span><span class="ch" style="--d:1.11s">A</span><span class="ch" style="--d:1.16s">R</span><span class="ch" style="--d:1.20s">L</span><span class="ch" style="--d:1.24s">A</span></span></h1>
     <p>THE INFRASTRUCTURE SERIES</p>
   </div>
   <button class="skip" type="button">Skip intro</button>
@@ -153,9 +155,9 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
 .art::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,var(--bg) 0%,#0d0d12a8 22%,transparent 55%),linear-gradient(0deg,var(--bg) 3%,#0d0d1299 26%,transparent 50%),linear-gradient(180deg,#0d0d12cc,transparent 20%)}
 .art .photo{position:absolute;right:4%;bottom:0;z-index:1;height:94%;width:auto;max-width:none;object-fit:cover;-webkit-mask:linear-gradient(0deg,transparent,#000 30%);mask:linear-gradient(0deg,transparent,#000 30%)}
 .has-photo .racks,.has-photo .mark{display:none}
-.copy{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;max-width:640px;padding-bottom:24px}
+.copy{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;max-width:720px;padding-bottom:24px}
 .badge{display:flex;align-items:center;gap:10px;color:#ddd;font:700 12px/1 Inter;letter-spacing:.5em}.badge img{width:28px}
-.hero h1{margin:12px 0 0;font:400 clamp(110px,19vw,270px)/.8 var(--disp);letter-spacing:.01em;background:linear-gradient(180deg,#fff 35%,#f6c3c8 72%,#e5182b 120%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px #e5182b40)}
+.hero h1{margin:12px 0 0;font:400 clamp(54px,7.6vw,118px)/.88 var(--disp);letter-spacing:.015em;text-wrap:balance;background:linear-gradient(180deg,#fff 35%,#f6c3c8 72%,#e5182b 120%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px #e5182b40)}
 .series{margin:8px 0 18px;color:var(--red);font:700 13px/1 Inter;letter-spacing:.55em}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;color:#ddd;font-size:14px}
 .meta .m{color:var(--ok);font-weight:700}.meta .box{padding:1px 6px;border:1px solid #8a8a96;font-size:12px}
@@ -184,7 +186,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
   </div>
   <div class="copy">
     <div class="badge"><img src="nuv.png" alt="">SERIES</div>
-    <h1>VAMSI</h1>
+    <h1>VAMSI NALLAJARLA</h1>
     <p class="series">THE INFRASTRUCTURE SERIES</p>
     <div class="meta"><span class="m">99.95% uptime</span><span class="box">LEAD</span><span>7 years</span><span>·</span><span>3 Seasons</span><span>·</span><span>4 Originals</span><span>·</span><span>11 Certifications</span></div>
     <p class="genre">Infrastructure Lead · Linux · Windows Server · AWS · Azure · GCP</p>
@@ -492,8 +494,9 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
 .poster.ph:hover .photo{transform:scale(1.04)}
 .poster.ph::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,#0d0d1259,transparent 22%),radial-gradient(120% 90% at 50% 40%,transparent 62%,#0d0d1266)}
 .poster.ph .ep2{background:#0009;backdrop-filter:blur(4px)}
-.pilot{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
-@media(max-width:860px){.pilot{grid-template-columns:1fr}.poster{max-width:460px}}
+.pilot{grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+.poster.ph{width:100%;max-width:400px}
+@media(max-width:860px){.pilot{grid-template-columns:1fr}.poster,.poster.ph{max-width:340px}}
 </style>
 <section class="band" id="pilot" data-k="pilot">
   <p class="eyebrow">The pilot</p>
